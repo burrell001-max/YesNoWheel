@@ -160,8 +160,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       </div>
       <button id="btnSettings" class="nav-btn" type="button" data-i18n-title="settings"><span aria-hidden="true">⚙</span> <span data-i18n="settings"></span></button>
       <button id="btnShare" class="nav-btn share" type="button"><span aria-hidden="true">⤴</span> <span data-i18n="share"></span></button>
-      <a class="nav-btn" href="tools.html"><span aria-hidden="true">✦</span> Tools</a>
-      <a class="nav-btn" href="blog.html">Blog</a>
+      <a class="nav-btn" href="tools.html"><span aria-hidden="true">✦</span> <span data-i18n="navTools">Tools</span></a>
+      <a class="nav-btn" href="blog.html"><span data-i18n="navBlog">Blog</span></a>
       <button id="btnFullscreen" class="icon-btn" type="button" data-i18n-title="fullscreen">⛶</button>
     </nav>
     <div class="topbar-tools">
@@ -181,12 +181,12 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       <h1 id="stageTitle" class="stage-title">Custom Picker Wheel</h1>
       <p id="stageDesc" class="stage-desc" hidden></p>
       <div class="fab-col top">
-        <button id="fabEdit" class="fab dark" type="button" title="Edit entries" aria-label="Edit entries">✎</button>
-        <button id="fabResults" class="fab" type="button" title="Results" aria-label="Results">🏆</button>
+        <button id="fabEdit" class="fab dark" type="button" title="Edit entries" aria-label="Edit entries" data-i18n-title="fabEdit">✎</button>
+        <button id="fabResults" class="fab" type="button" title="Results" aria-label="Results" data-i18n-title="fabResults">🏆</button>
       </div>
       <div class="fab-col bottom">
-        <button id="fabSound" class="fab" type="button" title="Sound" aria-label="Sound">🔊</button>
-        <button id="fabFull" class="fab" type="button" title="Full screen" aria-label="Full screen">⛶</button>
+        <button id="fabSound" class="fab" type="button" title="Sound" aria-label="Sound" data-i18n-title="fabSound">🔊</button>
+        <button id="fabFull" class="fab" type="button" title="Full screen" aria-label="Full screen" data-i18n-title="fabFull">⛶</button>
       </div>
       <div class="wheel-wrap" id="wheelWrap">
         <canvas id="wheel" tabindex="0" role="button" data-i18n-title="spin"></canvas>
@@ -348,9 +348,9 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
 
 <footer class="sitefoot"><div class="cols">
   <div><b>YesNoWheel</b>&copy; 2026</div>
-  <div><b>Explore</b><a href="tools.html">Tools</a><a href="blog.html">Blog</a><a href="resources.html">Resources</a><a href="about.html">About</a></div>
-  <div><b>Help</b><a href="contact.html">Feedback &amp; Contact</a></div>
-  <div><b>Legal</b><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="cookies.html">Cookie Policy</a></div>
+  <div><b data-i18n="footExplore">Explore</b><a href="tools.html"><span data-i18n="footTools">Tools</span></a><a href="blog.html"><span data-i18n="footBlog">Blog</span></a><a href="resources.html"><span data-i18n="footResources">Resources</span></a><a href="about.html"><span data-i18n="footAbout">About</span></a></div>
+  <div><b data-i18n="footHelp">Help</b><a href="contact.html"><span data-i18n="footFeedback">Feedback &amp; Contact</span></a></div>
+  <div><b data-i18n="footLegal">Legal</b><a href="privacy.html"><span data-i18n="footPrivacy">Privacy Policy</span></a><a href="terms.html"><span data-i18n="footTerms">Terms and Conditions</span></a><a href="cookies.html"><span data-i18n="footCookies">Cookie Policy</span></a></div>
 </div></footer>
 
   <!-- Settings drawer -->
@@ -435,6 +435,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   </noscript>
 
   <script src="i18n.js" defer></script>
+  <script src="i18n-chrome.js" defer></script>
   <script src="app.js" defer></script>
   <script>
     document.getElementById('btnShare').addEventListener('click', function () {

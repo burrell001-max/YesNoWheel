@@ -101,8 +101,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       </div>
       <button id="btnSettings" class="nav-btn" type="button" data-i18n-title="settings"><span aria-hidden="true">⚙</span> <span data-i18n="settings"></span></button>
       <button id="btnShare" class="nav-btn share" type="button"><span aria-hidden="true">⤴</span> <span data-i18n="share"></span></button>
-      <a class="nav-btn" href="tools.html"><span aria-hidden="true">✦</span> Tools</a>
-      <a class="nav-btn" href="blog.html">Blog</a>
+      <a class="nav-btn" href="tools.html"><span aria-hidden="true">✦</span> <span data-i18n="navTools">Tools</span></a>
+      <a class="nav-btn" href="blog.html"><span data-i18n="navBlog">Blog</span></a>
       <button id="btnFullscreen" class="icon-btn" type="button" data-i18n-title="fullscreen">⛶</button>
     </nav>
     <div class="topbar-tools">
@@ -111,8 +111,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   </header>
   <div class="banner">
     <div class="banner-text">
-      <div class="banner-title">Yes or No Wheel</div>
-      <div class="banner-tag">Spin it, trust it, move on.</div>
+      <div class="banner-title" data-i18n="bannerTitle">Yes or No Wheel</div>
+      <div class="banner-tag" data-i18n="bannerTag">Spin it, trust it, move on.</div>
       <input id="titleInput" class="title-input" type="text" maxlength="80" data-i18n-ph="wheelTitlePh" data-i18n-title="wheelTitlePh" autocomplete="off">
     </div>
   </div>
@@ -122,12 +122,12 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       <h1 id="stageTitle" class="stage-title">Yes or No Wheel</h1>
       <p id="stageDesc" class="stage-desc" hidden></p>
       <div class="fab-col top">
-        <button id="fabEdit" class="fab dark" type="button" title="Edit entries" aria-label="Edit entries">✎</button>
-        <button id="fabResults" class="fab" type="button" title="Results" aria-label="Results">🏆</button>
+        <button id="fabEdit" class="fab dark" type="button" title="Edit entries" aria-label="Edit entries" data-i18n-title="fabEdit">✎</button>
+        <button id="fabResults" class="fab" type="button" title="Results" aria-label="Results" data-i18n-title="fabResults">🏆</button>
       </div>
       <div class="fab-col bottom">
-        <button id="fabSound" class="fab" type="button" title="Sound" aria-label="Sound">🔊</button>
-        <button id="fabFull" class="fab" type="button" title="Full screen" aria-label="Full screen">⛶</button>
+        <button id="fabSound" class="fab" type="button" title="Sound" aria-label="Sound" data-i18n-title="fabSound">🔊</button>
+        <button id="fabFull" class="fab" type="button" title="Full screen" aria-label="Full screen" data-i18n-title="fabFull">⛶</button>
       </div>
       <div class="wheel-wrap" id="wheelWrap">
         <canvas id="wheel" tabindex="0" role="button" data-i18n-title="spin"></canvas>
@@ -225,11 +225,11 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   </main>
 
 <div class="guide" lang="en">
-  <section><h2>Free Yes or No Wheel and Random Yes or No Generator With No Sign-Up</h2>
+  <section data-guide="intro"><h2>Free Yes or No Wheel and Random Yes or No Generator With No Sign-Up</h2>
     <p>This is a free yes or no wheel and random yes or no generator you can spin in one click, plus a full custom decision maker wheel for names, tasks, prizes or anything else you need to choose between. It is a simple yes or no spinner on the surface, with the options of a full yes no picker wheel underneath, including a yes no maybe wheel mode. Everything runs in your browser, so there is nothing to install and no account or sign-up to create.</p>
     <p>Use the Yes/No Wheel tab for a quick answer, or switch to Custom Wheel to build your own list. The sections below explain how each part works, so you know what you are getting before you spin.</p></section>
   <hr>
-  <section><h2>How to Use the Wheel in Four Steps</h2>
+  <section data-guide="howto"><h2>How to Use the Wheel in Four Steps</h2>
     <ol>
       <li><b>Write the question in the banner.</b> Keep it to one decision with two answers and a time frame: &quot;Should I take the early train tomorrow?&quot; rather than &quot;Should I sort out my week?&quot; The title is editable, so the wheel can show the question while you spin.</li>
       <li><b>Choose the wheel.</b> Stay on the Yes/No tab for an answer, or open Custom Wheel and type, paste or import the options you are choosing between. Custom entries can carry a weight, an image and a colour.</li>
@@ -238,20 +238,20 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
     </ol>
     <p>The first spin is the one that counts. Spinning again because the answer was unwelcome turns a decision into a negotiation with yourself, which is the loop the wheel exists to break.</p></section>
   <hr>
-  <section><h2>How the Spin Is Decided</h2>
+  <section data-guide="decided"><h2>How the Spin Is Decided</h2>
     <p>Each spin picks its result first, then animates the wheel so it lands on that slice. The pick uses your browser's built-in random number generator (<code>crypto.getRandomValues</code>), which is designed for unpredictable output, and falls back to a standard random function only if your browser does not support it. Spin speed, spin length and the physics of the pointer are visual only. They do not change which slice wins.</p>
     <p>On the Yes/No wheel every slice has the same chance. On a custom wheel, an entry with a weight of 2 is twice as likely to win as an entry with a weight of 1, so you can make a wheel where some choices are deliberately more likely than others.</p></section>
   <hr>
-  <section><h2>Yes No Maybe Wheel and Repeated Spins</h2>
+  <section data-guide="maybe"><h2>Yes No Maybe Wheel and Repeated Spins</h2>
     <p>The default wheel gives a firm Yes or No. Turn on the third option and it becomes a Yes, No or Maybe wheel, which fits questions where "not yet" is a fair answer, such as "Should I decide tomorrow?" With three equal slices, each answer has a one in three chance on every spin.</p>
     <p>Use Yes/No when you want the wheel to settle a question, and Yes/No/Maybe when you want a nudge that leaves room to think. A Maybe result is a useful signal in itself: it often means the choice matters less than you thought, or that you need one more piece of information first.</p>
     <p>You can also spin up to five wheels at once. This is useful when you want a tally instead of a single result, for example asking the same question five times and going with the majority. A running scoreboard counts every result, and the Results tab keeps a history you can export as CSV.</p></section>
   <hr>
-  <section><h2>Is the Yes or No Wheel Really 50/50?</h2>
+  <section data-guide="fifty"><h2>Is the Yes or No Wheel Really 50/50?</h2>
     <p>Yes. As a random yes or no generator, it is fair. The Yes/No wheel has two slices of equal size, and each spin picks one of them with an equal 50% chance, using your browser's secure random number generator. The result does not depend on where the wheel stopped last time, how hard you click, or how long the spin runs.</p>
     <p>Each spin is independent, so past results do not change the next one. Streaks still happen: five Yes results in a row come up about once in every 32 sequences of five spins. That is normal randomness, not a sign that the wheel is broken or "due" for a No. If you want uneven odds on purpose, build a custom wheel and give an entry a higher weight.</p></section>
   <hr>
-  <section><h2>Yes or No Wheel vs a Coin Flip</h2>
+  <section data-guide="coin"><h2>Yes or No Wheel vs a Coin Flip</h2>
     <p>A coin flip and a Yes/No wheel both give a 50/50 answer, so for a single quick decision either one works. The wheel adds a few things a coin cannot.</p>
     <ul>
       <li><b>More than two outcomes.</b> Add Maybe, or switch to a custom wheel with any number of choices.</li>
@@ -261,7 +261,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
     </ul>
     <p>A coin is faster if you have one in your pocket. A wheel is better when you want a group to see the decision, keep a record, or go beyond Yes and No.</p></section>
   <hr>
-  <section><h2>Build a Custom Picker Wheel</h2>
+  <section data-guide="custom"><h2>Build a Custom Picker Wheel</h2>
     <p>Open the Custom Wheel tab to enter your own entries. You can type them one at a time or paste a whole list in text view, using one entry per line, or a weight and a name separated by a comma. Each entry can have its own color, image and weight, and you can hide, duplicate, delete or drag entries into a new order.</p>
     <ul>
       <li><b>Import and export:</b> load a list from a CSV, TXT or JSON file, and export your list or spin history when you are done.</li>
@@ -271,38 +271,38 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       <li><b>Shuffle, sort and search</b> help keep long lists manageable.</li>
     </ul></section>
   <hr>
-  <section><h2>Settings and Presenting to a Group</h2>
+  <section data-guide="settings"><h2>Settings and Presenting to a Group</h2>
     <p>Open Settings to change how long the wheel spins (1 to 15 seconds), how fast it starts, whether it idles slowly while waiting, and whether it plays tick and victory sounds or confetti. You can switch between light and dark themes, choose a color palette, and edit the wheel's title and description.</p>
     <p>Fullscreen presentation mode removes the surrounding page, which works well on a classroom projector or a shared screen. Press Space or Enter to spin and Esc to leave fullscreen.</p></section>
   <hr>
-  <section><h2>Share or Embed Your Wheel</h2>
+  <section data-guide="share"><h2>Share or Embed Your Wheel</h2>
     <p>Use the Share button to copy a link that contains your wheel. The list is stored in the link itself, so anyone who opens it sees the same wheel without needing an account. If you run a website or a class page, you can also copy an iframe snippet and embed the wheel directly.</p></section>
   <hr>
-  <section><h2>Use the Wheel on Stream or in a Classroom</h2>
+  <section data-guide="stream"><h2>Use the Wheel on Stream or in a Classroom</h2>
     <p>Because the wheel is a normal web page, you can show it to an audience without installing anything. For a live stream, add the page as a Browser Source in OBS or Streamlabs and use the Interact option to click Spin. For a classroom or meeting, open it in fullscreen on a projector or shared screen.</p>
     <p>Turn on Mystery mode to hide the result until the reveal, and keep confetti and sounds on for a more lively moment. If you need a specific set of choices every time, build the wheel once, copy the share link and reuse it.</p></section>
   <hr>
-  <section><h2>Ten Languages</h2>
+  <section data-guide="languages"><h2>Ten Languages</h2>
     <p>The wheel is available in English, Spanish, French, German, Portuguese, Italian, Japanese, Korean, Chinese and Arabic, with right-to-left layout for Arabic. It picks a language from your browser, remembers your choice, and you can switch at any time from the menu or by adding <code>?lang=</code> and a language code to the address.</p></section>
   <hr>
-  <section><h2>Privacy: What Stays on Your Device</h2>
+  <section data-guide="privacy"><h2>Privacy: What Stays on Your Device</h2>
     <p>Your lists, settings and spin history are saved in your own browser and are not sent to a server, and the wheel keeps working offline once the page has loaded. See the <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookie Policy</a> for details about analytics and cookies on this site.</p></section>
   <hr>
-  <section><h2>Good Uses for a Yes or No Wheel</h2>
+  <section data-guide="uses"><h2>Good Uses for a Yes or No Wheel</h2>
     <p>The wheel works best for small choices where either answer is fine:</p>
     <ul class="pills"><li>Eat out tonight?</li><li>Go to the gym?</li><li>One more episode?</li><li>Try something new?</li><li>Start the game?</li></ul>
     <h3>Classrooms and teams</h3><p>Pick who answers next, decide whether to run another round, or choose a presentation order with Elimination mode so nobody is picked twice.</p>
     <h3>Party games and streams</h3><p>Spin to decide whether a player takes the dare, answers the question or passes the turn. Use Mystery mode to build suspense for the audience.</p>
     <h3>Breaking a tie</h3><p>When two options are close and you honestly cannot choose, a spin ends the debate. Pay attention to how you feel about the result, because your reaction is often useful information.</p></section>
   <hr>
-  <section><h2>Tips for a Better Answer</h2>
+  <section data-guide="tips"><h2>Tips for a Better Answer</h2>
     <h3>Ask one clear question</h3><p>"Should I cook dinner tonight?" works better than "What should I do tonight?" Both Yes and No need to be real, acceptable answers.</p>
     <h3>Set your rule before you spin</h3><p>Decide in advance whether the first result is final or whether you will go best of three. Without a rule, it is easy to keep spinning until you hear what you wanted.</p>
     <h3>Notice your reaction</h3><p>If the wheel says No and you feel disappointed, you have learned what you wanted. You can follow the wheel or follow that feeling.</p>
     <h3>Keep it low-stakes</h3><p>Do not use a random result for health, safety, money or legal decisions. Use reliable information and a qualified professional for those.</p>
     <p>Want the longer version? <a href="post-how-to-use-a-yes-no-wheel.html">How to use a yes or no wheel</a> covers writing the question and testing both answers before you spin.</p></section>
   <hr>
-  <section><h2>Frequently Asked Questions</h2>
+  <section data-guide="faq"><h2>Frequently Asked Questions</h2>
     <details><summary>Is the Yes or No wheel random?</summary><p>Yes. Each spin picks its result at random using your browser's secure random number generator, then the wheel animates to that slice. The animation does not influence the outcome.</p></details>
     <details><summary>Is the Yes or No wheel really 50/50?</summary><p>Yes. The Yes/No wheel has two equal slices, and each spin gives each answer an equal chance. Previous results do not affect the next spin.</p></details>
     <details><summary>How is this different from a coin flip?</summary><p>Both give a 50/50 answer. The wheel also lets you add Maybe, weight the odds, keep a results history and show the decision to a group on a screen.</p></details>
@@ -317,7 +317,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
     <details><summary>Does it cost anything?</summary><p>No. The wheel is free and needs no account.</p></details>
   </section>
   <hr>
-  <section><h2>More Spin the Wheel Generators</h2>
+  <section data-guide="more"><h2>More Spin the Wheel Generators</h2>
     <p>Beyond Yes or No, this site is a free spin the wheel generator for any list. Pick the one that fits and edit it before you spin:</p>
     <ul>
       <li><a href="custom-picker-wheel.html">Custom wheel</a>: your own entries, colors, weights and images.</li>
@@ -328,15 +328,15 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
     </ul>
     <p>See <a href="tools.html">all tools</a>.</p></section>
   <hr>
-  <section><h2>Tell Us What You Think</h2>
+  <section data-guide="contact"><h2>Tell Us What You Think</h2>
     <p>Found a bug or have an idea? <a href="contact.html">Send us a message</a> and we will look at it.</p></section>
 </div>
 
 <footer class="sitefoot"><div class="cols">
   <div><b>YesNoWheel</b>&copy; 2026</div>
-  <div><b>Explore</b><a href="tools.html">Tools</a><a href="blog.html">Blog</a><a href="resources.html">Resources</a><a href="about.html">About</a></div>
-  <div><b>Help</b><a href="contact.html">Feedback &amp; Contact</a></div>
-  <div><b>Legal</b><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="cookies.html">Cookie Policy</a></div>
+  <div><b data-i18n="footExplore">Explore</b><a href="tools.html"><span data-i18n="footTools">Tools</span></a><a href="blog.html"><span data-i18n="footBlog">Blog</span></a><a href="resources.html"><span data-i18n="footResources">Resources</span></a><a href="about.html"><span data-i18n="footAbout">About</span></a></div>
+  <div><b data-i18n="footHelp">Help</b><a href="contact.html"><span data-i18n="footFeedback">Feedback &amp; Contact</span></a></div>
+  <div><b data-i18n="footLegal">Legal</b><a href="privacy.html"><span data-i18n="footPrivacy">Privacy Policy</span></a><a href="terms.html"><span data-i18n="footTerms">Terms and Conditions</span></a><a href="cookies.html"><span data-i18n="footCookies">Cookie Policy</span></a></div>
 </div></footer>
 
   <!-- Settings drawer -->
@@ -421,6 +421,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   </noscript>
 
   <script src="i18n.js" defer></script>
+  <script src="i18n-chrome.js" defer></script>
+  <script src="i18n-guide.js" defer></script>
   <script src="app.js" defer></script>
   <script>
     document.getElementById('btnShare').addEventListener('click', function () {

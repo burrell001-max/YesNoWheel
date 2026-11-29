@@ -256,9 +256,33 @@
     return 'en';
   }
   var lang = pickLang();
-  var t = function (k) { return I.t(lang, k); };
+  var t = function (k) {
+    var c = window.I18NC && I18NC.chrome && I18NC.chrome[lang];
+    return c && c[k] != null ? c[k] : I.t(lang, k);
+  };
 
   function setMeta(sel, val) { var el = $(sel); if (el) el.setAttribute('content', val); }
+
+  /* The homepage guide is translated as whole sections, because its blocks mix
+     paragraphs, lists, links and bold runs. The English markup is snapshotted
+     once, so switching back restores it without keeping a second copy in JS. */
+  var guideEN = null;
+  function applyGuide() {
+    var sections = $$('.guide section[data-guide]');
+    if (!sections.length) return;
+    if (!guideEN) {
+      guideEN = {};
+      sections.forEach(function (el) { guideEN[el.dataset.guide] = el.innerHTML; });
+    }
+    var gd = window.I18NC && I18NC.guide && I18NC.guide[lang];
+    sections.forEach(function (el) {
+      var k = el.dataset.guide;
+      var html = (lang !== 'en' && gd && gd[k]) || guideEN[k];
+      if (html != null && el.innerHTML !== html) el.innerHTML = html;
+    });
+    var g = document.querySelector('.guide');
+    if (g) { g.lang = lang; g.dir = I.isRtl(lang) ? 'rtl' : 'ltr'; }
+  }
 
   function applyI18n() {
     var de = document.documentElement;
@@ -281,6 +305,7 @@
       el.title = v;
       el.setAttribute('aria-label', v);
     });
+    applyGuide();
     $('#langSelect').value = lang;
     try { localStorage.setItem(LANGKEY, lang); } catch (e) { /* ignore */ }
     try {
