@@ -267,9 +267,28 @@
      paragraphs, lists, links and bold runs. The English markup is snapshotted
      once, so switching back restores it without keeping a second copy in JS. */
   var guideEN = null;
+  var guideLoading = false;
+  function loadGuide(cb) {
+    if (window.I18NC && I18NC.guide) { cb(); return; }
+    var s = document.getElementById('guideI18n');
+    if (!s) {
+      s = document.createElement('script');
+      s.id = 'guideI18n';
+      s.src = 'i18n-guide.js?v=20261129c';
+      s.defer = true;
+      document.head.appendChild(s);
+    }
+    s.addEventListener('load', function () { guideLoading = false; cb(); });
+    s.addEventListener('error', function () { guideLoading = false; });
+    guideLoading = true;
+  }
   function applyGuide() {
     var sections = $$('.guide section[data-guide]');
     if (!sections.length) return;
+    if (lang !== 'en' && !(window.I18NC && I18NC.guide)) {
+      if (!guideLoading) loadGuide(applyGuide);
+      return;
+    }
     if (!guideEN) {
       guideEN = {};
       sections.forEach(function (el) { guideEN[el.dataset.guide] = el.innerHTML; });
@@ -282,6 +301,44 @@
     });
     var g = document.querySelector('.guide');
     if (g) { g.lang = lang; g.dir = I.isRtl(lang) ? 'rtl' : 'ltr'; }
+  }
+
+  /* Tool guides keep their English markup in the page and fetch one pack for
+     the selected language. The English snapshot is taken once so switching
+     back does not need a second copy in the bundle. */
+  var guidePackEN = null, guidePacks = {}, guideSeq = 0;
+  function applyGuidePack() {
+    var g = document.querySelector('.guide');
+    if (!g || document.querySelector('.guide [data-guide]')) return;
+    if (guidePackEN === null) guidePackEN = g.innerHTML;
+    g.lang = lang;
+    g.dir = I.isRtl(lang) ? 'rtl' : 'ltr';
+    if (lang === 'en') {
+      if (g.innerHTML !== guidePackEN) g.innerHTML = guidePackEN;
+      return;
+    }
+    if (guidePacks[lang] != null) {
+      if (g.innerHTML !== guidePacks[lang]) g.innerHTML = guidePacks[lang];
+      return;
+    }
+    var wanted = lang, ticket = ++guideSeq;
+    fetch('i18n/pages/' + SLUG + '.' + wanted + '.json?v=20261129c', { credentials: 'same-origin' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || typeof data.main !== 'string') {
+          if (lang === wanted && ticket === guideSeq) {
+            g.innerHTML = guidePackEN;
+            g.lang = 'en';
+            g.dir = 'ltr';
+          }
+          return;
+        }
+        guidePacks[wanted] = data.main;
+        if (lang === wanted && ticket === guideSeq) g.innerHTML = data.main;
+      })
+      .catch(function () {
+        if (lang === wanted && ticket === guideSeq) g.innerHTML = guidePackEN;
+      });
   }
 
   function applyI18n() {
@@ -306,6 +363,7 @@
       el.setAttribute('aria-label', v);
     });
     applyGuide();
+    applyGuidePack();
     $('#langSelect').value = lang;
     try { localStorage.setItem(LANGKEY, lang); } catch (e) { /* ignore */ }
     try {

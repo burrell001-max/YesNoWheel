@@ -368,7 +368,7 @@ body.present .fab-col, body.embed .fab-col { display: none; }
      making that row 6px taller than the others. Drop the frame, keep the 44. */
   .topnav .seg { padding: 0; }
   .seg button { padding: 5px 10px; font-size: .84rem; }
-  #langSelect { max-width: 96px; padding: 4px 6px; font-size: .88rem; }
+  #langSelect, #siteLang { max-width: 96px; padding: 4px 6px; font-size: .88rem; }
   .icon-btn { width: 34px; height: 34px; font-size: 1rem; }
 }
 
@@ -384,7 +384,7 @@ body.present .fab-col, body.embed .fab-col { display: none; }
   .brand span { font-size: 1.1rem; }
   .nav-btn { padding: 4px 8px; font-size: .82rem; }
   .seg button { padding: 4px 8px; font-size: .8rem; }
-  #langSelect { max-width: 92px; padding: 4px 6px; }
+  #langSelect, #siteLang { max-width: 92px; padding: 4px 6px; }
   .layout { padding-top: 4px; padding-bottom: 4px; }
   .stage { padding: 6px 10px 8px; border-radius: 14px; gap: 8px; }
   .stage-title { font-size: 1rem; margin: 0; line-height: 1.25; }
