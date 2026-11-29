@@ -56,6 +56,11 @@
   function track(name, params) {
     return typeof window.ynwTrack === 'function' && window.ynwTrack(name, params) === true;
   }
+  function trackGoat(name, title) {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path: name, title: title, event: true });
+    }
+  }
   function trackPage() {
     if (pageTracked) return;
     /* stays false while analytics cookies are refused, so accepting the
@@ -1406,6 +1411,7 @@
       applyI18n();
       if (drawerOpen()) updateShare();
       track('language_change', { language: lang });
+      trackGoat('language_change', 'Language: ' + lang);
     });
 
     // mode

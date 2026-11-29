@@ -144,6 +144,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script data-goatcounter="https://yesno.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="topbar">
@@ -157,7 +159,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
         <button type="button" role="tab" data-mode="custom" data-i18n="customMode"></button>
       </div>
       <button id="btnSettings" class="nav-btn" type="button" data-i18n-title="settings"><span aria-hidden="true">⚙</span> <span data-i18n="settings"></span></button>
-      <button id="btnShare" class="nav-btn share" type="button"><span aria-hidden="true">⤴</span> <span data-i18n="share"></span></button>
+      <button id="btnShare" class="nav-btn share" type="button" data-goatcounter-click="share"><span aria-hidden="true">⤴</span> <span data-i18n="share"></span></button>
       <a class="nav-btn" href="tools.html"><span aria-hidden="true">✦</span> <span data-i18n="navTools">Tools</span></a>
       <a class="nav-btn" href="blog.html"><span data-i18n="navBlog">Blog</span></a>
       <button id="btnFullscreen" class="icon-btn" type="button" data-i18n-title="fullscreen">⛶</button>
@@ -189,7 +191,7 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
       <div class="wheel-wrap" id="wheelWrap">
         <canvas id="wheel" tabindex="0" role="button" data-i18n-title="spin"></canvas>
       </div>
-      <button id="spinBtn" class="btn primary big" type="button" data-i18n="spin"></button>
+      <button id="spinBtn" class="btn primary big" type="button" data-goatcounter-click="spin" data-i18n="spin"></button>
       <div id="tally" class="tally" hidden>
         <span class="tally-label" data-i18n="tally"></span>
         <span id="tallyItems" class="tally-items"></span>
@@ -362,7 +364,9 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   <div><b data-i18n="footExplore">Explore</b><a href="tools.html"><span data-i18n="footTools">Tools</span></a><a href="blog.html"><span data-i18n="footBlog">Blog</span></a><a href="resources.html"><span data-i18n="footResources">Resources</span></a><a href="about.html"><span data-i18n="footAbout">About</span></a></div>
   <div><b data-i18n="footHelp">Help</b><a href="contact.html"><span data-i18n="footFeedback">Feedback &amp; Contact</span></a></div>
   <div><b data-i18n="footLegal">Legal</b><a href="privacy.html"><span data-i18n="footPrivacy">Privacy Policy</span></a><a href="terms.html"><span data-i18n="footTerms">Terms and Conditions</span></a><a href="cookies.html"><span data-i18n="footCookies">Cookie Policy</span></a></div>
-</div></footer>
+</div>
+<p class="foot-analytics"><b data-i18n="footAnalytics">Analytics</b> <span data-i18n="footAnalyticsNote">GoatCounter measures aggregate pageviews without advertising cookies.</span></p>
+</footer>
 
   <!-- Settings drawer -->
   <div id="scrim" class="scrim" hidden></div>
@@ -446,8 +450,8 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
   </noscript>
 
   <script src="i18n.js?v=20261130b" defer></script>
-  <script src="i18n-chrome.js?v=20261130b" defer></script>
-  <script src="app.js?v=20261130b" defer></script>
+  <script src="i18n-chrome.js?v=20261130c" defer></script>
+  <script src="app.js?v=20261130c" defer></script>
   <script>
     document.getElementById('btnShare').addEventListener('click', function () {
       document.getElementById('btnSettings').click();

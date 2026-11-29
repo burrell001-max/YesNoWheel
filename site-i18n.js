@@ -21,6 +21,12 @@
   }
   function isRtl(code) { return code === 'ar'; }
 
+  function trackEvent(path, title) {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path: path, title: title, event: true });
+    }
+  }
+
   function pickLang() {
     var q = null;
     try { q = new URLSearchParams(location.search).get('lang'); } catch (e) { /* old browser */ }
@@ -167,6 +173,7 @@
         history.replaceState(null, '', url.toString());
       } catch (e) { /* file:// */ }
       apply();
+      trackEvent('language_change', 'Language: ' + lang);
     });
     wrap.appendChild(select);
     bar.appendChild(wrap);

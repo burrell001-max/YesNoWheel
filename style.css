@@ -295,6 +295,9 @@ body.present .stage, body.embed .stage { border: 0; box-shadow: none; background
 .sitefoot b { display: block; margin-bottom: 6px; color: var(--sun); }
 .sitefoot a { display: block; color: #fff4dc; margin-bottom: 6px; }
 .sitefoot a:hover { background: var(--primary); }
+.sitefoot .foot-analytics { max-width: 980px; margin: -8px auto 0; padding: 0 clamp(12px, 3vw, 28px) 26px; font-size: .82rem; line-height: 1.4; }
+.sitefoot .foot-analytics b { display: inline; margin: 0; margin-inline-end: 4px; color: var(--sun); }
+.sitefoot .foot-analytics span { opacity: .8; }
 body.present .guide, body.present .sitefoot, body.present .ad-slot, body.embed .guide, body.embed .sitefoot, body.embed .ad-slot { display: none !important; }
 @media (max-width: 760px) { .sitefoot .cols { grid-template-columns: 1fr 1fr; } }
 
