@@ -19,7 +19,7 @@
     en: {
       title: 'Yes or No Wheel – Free Random Yes or No Generator | YesNoWheel',
       h1yesno: 'Yes or No Wheel – Free Yes No Generator & Decision Spinner',
-      desc: 'Spin the free Yes or No wheel, a random yes or no generator and yes no picker wheel for instant 50/50 decisions. Add Maybe or build a custom spinner. No sign-up.',
+      desc: 'Spin the free Yes or No wheel, a random yes or no generator and picker for instant 50/50 decisions. Add Maybe or build a custom spinner. No sign-up.',
       yesnoMode: 'Yes/No Wheel', customMode: 'Custom Wheel', settings: 'Settings', fullscreen: 'Fullscreen', exitFullscreen: 'Exit fullscreen', language: 'Language', wheelTitlePh: 'Wheel title',
       spin: 'SPIN', yes: 'Yes', no: 'No', maybe: 'Maybe', opt2: 'Yes / No', opt3: 'Yes / No / Maybe', sets: 'Number of sets', tally: 'Scoreboard', resetTally: 'Reset scoreboard',
       listView: 'List', textView: 'Text', addEntry: 'Add entry', entryPh: 'Enter an option', textPh: 'One entry per line.\nUse "weight, text" to set a weight, e.g. 3, Pizza', search: 'Search entries', shuffle: 'Shuffle', sortAZ: 'Sort A–Z', delEmpty: 'Delete empty', clearAll: 'Clear all', importFile: 'Import CSV/TXT', exportCSV: 'Export CSV', exportJSON: 'Export JSON', restoreHidden: 'Restore hidden',
@@ -32,7 +32,7 @@
     },
     es: {
       title: 'Ruleta Sí o No - Rueda de Decisiones y Sorteos Aleatorios | YesNoWheel',
-      desc: 'Gira la ruleta de Sí o No para tomar una decisión al azar, o crea una rueda personalizada con tus nombres, pesos e imágenes. Gratis, sin registro, funciona sin conexión en 10 idiomas.',
+      desc: 'Gira la ruleta de Sí o No para decidir al azar, o crea una rueda personalizada con tus nombres, pesos e imágenes. Gratis, sin registro, offline y en 10 idiomas.',
       yesnoMode: 'Ruleta Sí/No', customMode: 'Ruleta personalizada', settings: 'Ajustes', fullscreen: 'Pantalla completa', exitFullscreen: 'Salir de pantalla completa', language: 'Idioma', wheelTitlePh: 'Título de la ruleta',
       spin: 'GIRAR', yes: 'Sí', no: 'No', maybe: 'Quizás', opt2: 'Sí / No', opt3: 'Sí / No / Quizás', sets: 'Número de series', tally: 'Marcador', resetTally: 'Reiniciar marcador',
       listView: 'Lista', textView: 'Texto', addEntry: 'Añadir opción', entryPh: 'Escribe una opción', textPh: 'Una opción por línea.\nUsa "peso, texto" para asignar un peso, p. ej. 3, Pizza', search: 'Buscar opciones', shuffle: 'Mezclar', sortAZ: 'Ordenar A–Z', delEmpty: 'Borrar vacías', clearAll: 'Borrar todo', importFile: 'Importar CSV/TXT', exportCSV: 'Exportar CSV', exportJSON: 'Exportar JSON', restoreHidden: 'Restaurar ocultas',
@@ -45,7 +45,7 @@
     },
     fr: {
       title: 'Roue Oui ou Non - Roue de Décision et Tirage au Sort | YesNoWheel',
-      desc: 'Faites tourner la roue Oui ou Non pour décider au hasard, ou créez une roue personnalisée avec vos noms, poids et images. Gratuit, sans inscription, fonctionne hors ligne en 10 langues.',
+      desc: 'Faites tourner la roue Oui ou Non pour décider au hasard, ou créez une roue avec vos noms, poids et images. Gratuit, sans inscription, hors ligne, 10 langues.',
       yesnoMode: 'Roue Oui/Non', customMode: 'Roue personnalisée', settings: 'Paramètres', fullscreen: 'Plein écran', exitFullscreen: 'Quitter le plein écran', language: 'Langue', wheelTitlePh: 'Titre de la roue',
       spin: 'TOURNER', yes: 'Oui', no: 'Non', maybe: 'Peut-être', opt2: 'Oui / Non', opt3: 'Oui / Non / Peut-être', sets: 'Nombre de séries', tally: 'Tableau des scores', resetTally: 'Réinitialiser les scores',
       listView: 'Liste', textView: 'Texte', addEntry: 'Ajouter une option', entryPh: 'Saisissez une option', textPh: 'Une option par ligne.\nUtilisez « poids, texte » pour définir un poids, ex. 3, Pizza', search: 'Rechercher', shuffle: 'Mélanger', sortAZ: 'Trier A–Z', delEmpty: 'Supprimer les vides', clearAll: 'Tout effacer', importFile: 'Importer CSV/TXT', exportCSV: 'Exporter en CSV', exportJSON: 'Exporter en JSON', restoreHidden: 'Restaurer les masquées',
@@ -58,7 +58,7 @@
     },
     de: {
       title: 'Ja oder Nein Rad - Zufallsrad & Entscheidungsrad | YesNoWheel',
-      desc: 'Drehe das Ja-oder-Nein-Rad für eine zufällige Entscheidung oder erstelle ein eigenes Glücksrad mit Namen, Gewichtungen und Bildern. Kostenlos, ohne Anmeldung, offline nutzbar in 10 Sprachen.',
+      desc: 'Drehe das Ja-oder-Nein-Rad oder erstelle ein eigenes Glücksrad mit Namen, Gewichten und Bildern. Kostenlos, ohne Anmeldung, offline und in 10 Sprachen.',
       yesnoMode: 'Ja/Nein-Rad', customMode: 'Eigenes Rad', settings: 'Einstellungen', fullscreen: 'Vollbild', exitFullscreen: 'Vollbild beenden', language: 'Sprache', wheelTitlePh: 'Titel des Rads',
       spin: 'DREHEN', yes: 'Ja', no: 'Nein', maybe: 'Vielleicht', opt2: 'Ja / Nein', opt3: 'Ja / Nein / Vielleicht', sets: 'Anzahl der Sätze', tally: 'Anzeigetafel', resetTally: 'Anzeigetafel zurücksetzen',
       listView: 'Liste', textView: 'Text', addEntry: 'Eintrag hinzufügen', entryPh: 'Option eingeben', textPh: 'Ein Eintrag pro Zeile.\nMit „Gewicht, Text“ legst du eine Gewichtung fest, z. B. 3, Pizza', search: 'Einträge suchen', shuffle: 'Mischen', sortAZ: 'A–Z sortieren', delEmpty: 'Leere löschen', clearAll: 'Alle löschen', importFile: 'CSV/TXT importieren', exportCSV: 'Als CSV exportieren', exportJSON: 'Als JSON exportieren', restoreHidden: 'Ausgeblendete wiederherstellen',
@@ -71,7 +71,7 @@
     },
     pt: {
       title: 'Roleta Sim ou Não - Roda da Sorte e Decisões Aleatórias | YesNoWheel',
-      desc: 'Gire a roleta Sim ou Não para tomar uma decisão aleatória, ou crie uma roda personalizada com seus nomes, pesos e imagens. Grátis, sem cadastro, funciona offline em 10 idiomas.',
+      desc: 'Gire a roleta Sim ou Não para decidir ao acaso, ou crie uma roda personalizada com seus nomes, pesos e imagens. Grátis, sem cadastro, offline e em 10 idiomas.',
       yesnoMode: 'Roleta Sim/Não', customMode: 'Roda personalizada', settings: 'Configurações', fullscreen: 'Tela cheia', exitFullscreen: 'Sair da tela cheia', language: 'Idioma', wheelTitlePh: 'Título da roda',
       spin: 'GIRAR', yes: 'Sim', no: 'Não', maybe: 'Talvez', opt2: 'Sim / Não', opt3: 'Sim / Não / Talvez', sets: 'Número de conjuntos', tally: 'Placar', resetTally: 'Zerar placar',
       listView: 'Lista', textView: 'Texto', addEntry: 'Adicionar opção', entryPh: 'Digite uma opção', textPh: 'Uma opção por linha.\nUse "peso, texto" para definir um peso, ex.: 3, Pizza', search: 'Buscar opções', shuffle: 'Embaralhar', sortAZ: 'Ordenar A–Z', delEmpty: 'Excluir vazias', clearAll: 'Limpar tudo', importFile: 'Importar CSV/TXT', exportCSV: 'Exportar CSV', exportJSON: 'Exportar JSON', restoreHidden: 'Restaurar ocultas',
@@ -84,7 +84,7 @@
     },
     it: {
       title: 'Ruota Sì o No - Ruota delle Decisioni e Sorteggi Casuali | YesNoWheel',
-      desc: 'Gira la ruota Sì o No per una decisione casuale, oppure crea una ruota personalizzata con nomi, pesi e immagini. Gratis, senza registrazione, funziona offline in 10 lingue.',
+      desc: 'Gira la ruota Sì o No per decidere a caso, oppure crea una ruota personalizzata con nomi, pesi e immagini. Gratis, senza registrazione, offline e in 10 lingue.',
       yesnoMode: 'Ruota Sì/No', customMode: 'Ruota personalizzata', settings: 'Impostazioni', fullscreen: 'Schermo intero', exitFullscreen: 'Esci da schermo intero', language: 'Lingua', wheelTitlePh: 'Titolo della ruota',
       spin: 'GIRA', yes: 'Sì', no: 'No', maybe: 'Forse', opt2: 'Sì / No', opt3: 'Sì / No / Forse', sets: 'Numero di serie', tally: 'Tabellone', resetTally: 'Azzera tabellone',
       listView: 'Elenco', textView: 'Testo', addEntry: 'Aggiungi voce', entryPh: 'Inserisci un’opzione', textPh: 'Una voce per riga.\nUsa "peso, testo" per impostare un peso, es. 3, Pizza', search: 'Cerca voci', shuffle: 'Mescola', sortAZ: 'Ordina A–Z', delEmpty: 'Elimina vuote', clearAll: 'Cancella tutto', importFile: 'Importa CSV/TXT', exportCSV: 'Esporta CSV', exportJSON: 'Esporta JSON', restoreHidden: 'Ripristina nascoste',

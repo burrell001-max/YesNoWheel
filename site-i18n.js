@@ -44,6 +44,29 @@
   var packs = {};
   var seq = 0;
   var select = null;
+  var metaEN = {
+    title: document.title,
+    description: (document.querySelector('meta[name="description"]') || {}).content || '',
+    ogTitle: (document.querySelector('meta[property="og:title"]') || {}).content || '',
+    ogDescription: (document.querySelector('meta[property="og:description"]') || {}).content || '',
+    twitterTitle: (document.querySelector('meta[name="twitter:title"]') || {}).content || '',
+    twitterDescription: (document.querySelector('meta[name="twitter:description"]') || {}).content || ''
+  };
+
+  function setMeta(selector, value) {
+    var el = document.querySelector(selector);
+    if (el && value != null) el.setAttribute('content', value);
+  }
+
+  function applyMeta(meta) {
+    meta = meta || {};
+    document.title = meta.title || metaEN.title;
+    setMeta('meta[name="description"]', meta.description || metaEN.description);
+    setMeta('meta[property="og:title"]', meta.title || metaEN.ogTitle);
+    setMeta('meta[property="og:description"]', meta.description || metaEN.ogDescription);
+    setMeta('meta[name="twitter:title"]', meta.title || metaEN.twitterTitle);
+    setMeta('meta[name="twitter:description"]', meta.description || metaEN.twitterDescription);
+  }
 
   function setDirection() {
     document.documentElement.lang = lang;
@@ -76,27 +99,38 @@
   function applyContent() {
     if (!main) return;
     if (lang === 'en') {
+      applyMeta(null);
       show(source);
       return;
     }
     if (packs[lang] != null) {
-      show(packs[lang]);
+      applyMeta(packs[lang].meta);
+      show(packs[lang].main);
       return;
     }
     var wanted = lang;
     var ticket = ++seq;
-    fetch('i18n/pages/' + slug + '.' + wanted + '.json?v=20261129c', { credentials: 'same-origin' })
+    fetch('i18n/pages/' + slug + '.' + wanted + '.json?v=20261130b', { credentials: 'same-origin' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (!data || typeof data.main !== 'string') {
-          if (lang === wanted && ticket === seq) show(source);
+          if (lang === wanted && ticket === seq) {
+            applyMeta(null);
+            show(source);
+          }
           return;
         }
-        packs[wanted] = data.main;
-        if (lang === wanted && ticket === seq) show(data.main);
+        packs[wanted] = data;
+        if (lang === wanted && ticket === seq) {
+          applyMeta(data.meta);
+          show(data.main);
+        }
       })
       .catch(function () {
-        if (lang === wanted && ticket === seq) show(source);
+        if (lang === wanted && ticket === seq) {
+          applyMeta(null);
+          show(source);
+        }
       });
   }
 

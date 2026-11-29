@@ -274,7 +274,7 @@
     if (!s) {
       s = document.createElement('script');
       s.id = 'guideI18n';
-      s.src = 'i18n-guide.js?v=20261129c';
+      s.src = 'i18n-guide.js?v=20261130b';
       s.defer = true;
       document.head.appendChild(s);
     }
@@ -307,22 +307,52 @@
      the selected language. The English snapshot is taken once so switching
      back does not need a second copy in the bundle. */
   var guidePackEN = null, guidePacks = {}, guideSeq = 0;
+  var metaEN = null;
+
+  function snapshotMeta() {
+    if (metaEN) return;
+    metaEN = {
+      title: document.title,
+      description: (document.querySelector('meta[name="description"]') || {}).content || '',
+      ogTitle: (document.querySelector('meta[property="og:title"]') || {}).content || '',
+      ogDescription: (document.querySelector('meta[property="og:description"]') || {}).content || '',
+      twitterTitle: (document.querySelector('meta[name="twitter:title"]') || {}).content || '',
+      twitterDescription: (document.querySelector('meta[name="twitter:description"]') || {}).content || ''
+    };
+  }
+
+  function applyPageMeta(meta) {
+    snapshotMeta();
+    meta = meta || {};
+    document.title = meta.title || metaEN.title;
+    setMeta('meta[name="description"]', meta.description || metaEN.description);
+    setMeta('meta[property="og:title"]', meta.title || metaEN.ogTitle);
+    setMeta('meta[property="og:description"]', meta.description || metaEN.ogDescription);
+    setMeta('meta[name="twitter:title"]', meta.title || metaEN.twitterTitle);
+    setMeta('meta[name="twitter:description"]', meta.description || metaEN.twitterDescription);
+  }
+
   function applyGuidePack() {
     var g = document.querySelector('.guide');
     if (!g || document.querySelector('.guide [data-guide]')) return;
-    if (guidePackEN === null) guidePackEN = g.innerHTML;
+    if (guidePackEN === null) {
+      guidePackEN = g.innerHTML;
+      snapshotMeta();
+    }
     g.lang = lang;
     g.dir = I.isRtl(lang) ? 'rtl' : 'ltr';
     if (lang === 'en') {
       if (g.innerHTML !== guidePackEN) g.innerHTML = guidePackEN;
+      applyPageMeta(null);
       return;
     }
     if (guidePacks[lang] != null) {
-      if (g.innerHTML !== guidePacks[lang]) g.innerHTML = guidePacks[lang];
+      if (g.innerHTML !== guidePacks[lang].main) g.innerHTML = guidePacks[lang].main;
+      applyPageMeta(guidePacks[lang].meta);
       return;
     }
     var wanted = lang, ticket = ++guideSeq;
-    fetch('i18n/pages/' + SLUG + '.' + wanted + '.json?v=20261129c', { credentials: 'same-origin' })
+    fetch('i18n/pages/' + SLUG + '.' + wanted + '.json?v=20261130b', { credentials: 'same-origin' })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (data) {
         if (!data || typeof data.main !== 'string') {
@@ -330,14 +360,23 @@
             g.innerHTML = guidePackEN;
             g.lang = 'en';
             g.dir = 'ltr';
+            applyPageMeta(null);
           }
           return;
         }
-        guidePacks[wanted] = data.main;
-        if (lang === wanted && ticket === guideSeq) g.innerHTML = data.main;
+        guidePacks[wanted] = data;
+        if (lang === wanted && ticket === guideSeq) {
+          g.innerHTML = data.main;
+          applyPageMeta(data.meta);
+        }
       })
       .catch(function () {
-        if (lang === wanted && ticket === guideSeq) g.innerHTML = guidePackEN;
+        if (lang === wanted && ticket === guideSeq) {
+          g.innerHTML = guidePackEN;
+          g.lang = 'en';
+          g.dir = 'ltr';
+          applyPageMeta(null);
+        }
       });
   }
 
