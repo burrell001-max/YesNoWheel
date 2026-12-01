@@ -302,6 +302,7 @@ body.present .stage, body.embed .stage { border: 0; box-shadow: none; background
 .sitefoot .foot-social a { display: grid; place-items: center; width: 44px; height: 44px; margin: 0; border: 2px solid rgba(255, 244, 220, .35); border-radius: 10px; }
 .sitefoot .foot-social a:hover, .sitefoot .foot-social a:focus-visible { background: var(--sun); border-color: var(--sun); color: var(--ink); }
 .sitefoot .foot-social svg { width: 20px; height: 20px; fill: currentColor; }
+.sitefoot .foot-social + .foot-analytics { margin-top: 4px; }
 body.present .guide, body.present .sitefoot, body.present .ad-slot, body.embed .guide, body.embed .sitefoot, body.embed .ad-slot { display: none !important; }
 @media (max-width: 760px) { .sitefoot .cols { grid-template-columns: 1fr 1fr; } }
 
