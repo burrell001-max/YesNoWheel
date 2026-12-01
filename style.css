@@ -298,6 +298,10 @@ body.present .stage, body.embed .stage { border: 0; box-shadow: none; background
 .sitefoot .foot-analytics { max-width: 980px; margin: -8px auto 0; padding: 0 clamp(12px, 3vw, 28px) 26px; font-size: .82rem; line-height: 1.4; }
 .sitefoot .foot-analytics b { display: inline; margin: 0; margin-inline-end: 4px; color: var(--sun); }
 .sitefoot .foot-analytics span { opacity: .8; }
+.sitefoot .foot-social { max-width: 980px; margin: 0 auto; padding: 0 clamp(12px, 3vw, 28px) 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.sitefoot .foot-social a { display: grid; place-items: center; width: 44px; height: 44px; margin: 0; border: 2px solid rgba(255, 244, 220, .35); border-radius: 10px; }
+.sitefoot .foot-social a:hover, .sitefoot .foot-social a:focus-visible { background: var(--sun); border-color: var(--sun); color: var(--ink); }
+.sitefoot .foot-social svg { width: 20px; height: 20px; fill: currentColor; }
 body.present .guide, body.present .sitefoot, body.present .ad-slot, body.embed .guide, body.embed .sitefoot, body.embed .ad-slot { display: none !important; }
 @media (max-width: 760px) { .sitefoot .cols { grid-template-columns: 1fr 1fr; } }
 
