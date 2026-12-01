@@ -458,7 +458,7 @@
     return out;
   }
 
-  function changed() { invalidate(); save(); }
+  function changed() { lastResultIndex = -1; invalidate(); save(); }
 
   /* ----------------------------------------------------------------- audio */
   var AudioFX = {
@@ -925,6 +925,7 @@
     renderTally();
     renderResults();
     currentWinner = w;
+    lastResultIndex = indexAt();
     revealed = !(state.mode === 'custom' && state.mysteryResult);
     lastFocus = document.activeElement;
     renderResultModal();
@@ -961,6 +962,7 @@
       h += '<button class="btn" type="button" data-act="hide">' + esc(t('hideChoice')) + '</button>';
       h += '<button class="btn" type="button" data-act="hideall">' + esc(t('hideAll')) + '</button>';
     }
+    h += '<button class="btn" type="button" data-act="share">' + esc(t('copyResult')) + '</button>';
     act.innerHTML = h;
   }
 
@@ -992,6 +994,7 @@
     else if (a === 'hide') hideChoice(false);
     else if (a === 'hideall') hideChoice(true);
     else if (a === 'reveal') { revealed = true; renderResultModal(); focusModal(); celebrate(); }
+    else if (a === 'share') copyResultLink();
   });
   modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
 
@@ -1350,6 +1353,38 @@
       e: state.entries.map(function (e) { return [e.text, e.weight, e.color || '', +e.hidden, /^https?:/i.test(e.img) ? e.img : '']; })
     };
   }
+  /* A result link is the same payload plus the winning slice's index, so the
+     wheel can be parked on that slice when the link is opened. */
+  var lastResultIndex = -1;
+  function shareResultObj() {
+    var o = shareObj();
+    if (lastResultIndex > -1) o.r = lastResultIndex;
+    return o;
+  }
+  function resultLink() {
+    return shareBase() + '?lang=' + lang + '#s=' + encodeShare(shareResultObj());
+  }
+  function copyResultLink() {
+    if (lastResultIndex < 0 || !currentWinner) { toast(t('noResultYet')); return; }
+    copyText(resultLink());
+  }
+  /* Opening a result link parks the pointer on the shared slice and shows the
+     result, rather than making the visitor spin again for something that
+     already happened. */
+  function showSharedResult() {
+    if (!shared || typeof shared.r !== 'number') return;
+    var s = slices(), w = s[shared.r];
+    if (!w) return;
+    rot = mod(-Math.PI / 2 - (w.start + w.ang / 2), TAU);
+    lastIdx = indexAt();
+    currentWinner = w;
+    lastResultIndex = shared.r;
+    revealed = true;
+    renderResultModal();
+    lastFocus = null;
+    modal.hidden = false;
+    focusModal();
+  }
   function updateShare() {
     var data = encodeShare(shareObj());
     var base = shareBase() + '?lang=' + lang;
@@ -1682,6 +1717,7 @@
     $('#setCenterText').addEventListener('input', function (e) { state.s.centerText = e.target.value.slice(0, 12); save(); dirty = true; });
     $('#setCenterColor').addEventListener('input', function (e) { state.s.centerColor = e.target.value; save(); dirty = true; });
     $('#btnCopyLink').addEventListener('click', function () { updateShare(); copyText($('#shareLink').value); });
+    $('#btnCopyResult').addEventListener('click', copyResultLink);
     $('#btnCopyEmbed').addEventListener('click', function () { updateShare(); copyText($('#embedCode').value); });
     $('#btnResetAll').addEventListener('click', function () {
       if (!confirm(t('confirmSure'))) return;
@@ -1728,6 +1764,7 @@
   applyI18n();
   trackPage();
   resize();
+  showSharedResult();
   /* Jost arrives after first paint; repaint the cached layers when it lands,
      and re-fit because the wider face changes how far the title reaches. */
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { invalidate(); resize(); });

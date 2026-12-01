@@ -28,7 +28,7 @@
       actionMode: 'After each spin', normal: 'Normal', elimination: 'Elimination', accumulation: 'Accumulation',
       done: 'Done', hideChoice: 'Hide choice', hideAll: 'Hide all matching', tapReveal: 'Tap to reveal', winnerIs: 'The winner is', wins: 'wins',
       setSpin: 'Spin behavior', duration: 'Spin duration', speed: 'Spin speed', idle: 'Slow idle rotation', setEffects: 'Sound & effects', tick: 'Tick sound', victory: 'Victory sound', confetti: 'Confetti', dark: 'Dark theme', setStyle: 'Wheel & page style', palette: 'Color palette', vibrant: 'Vibrant', pastel: 'Pastel', neon: 'Neon', mono: 'Monochrome', custom: 'Custom', pageBg: 'Page background', resetColor: 'Reset', centerText: 'Center button text', centerColor: 'Center button color', wheelTitle: 'Wheel title', wheelDesc: 'Wheel description', descPh: 'Optional description',
-      share: 'Share & embed', copyLink: 'Copy share link', copyEmbed: 'Copy embed code', copied: 'Copied!', close: 'Close', minEntries: 'Add at least 2 visible entries to spin.', resetAll: 'Reset everything', confirmSure: 'Are you sure?', shortcuts: 'Space / Enter: spin · Esc: close', importFail: 'Could not read that file.'
+      share: 'Share & embed', copyLink: 'Copy share link', copyResult: 'Copy result link', noResultYet: 'Spin once to share a result.', copyEmbed: 'Copy embed code', copied: 'Copied!', close: 'Close', minEntries: 'Add at least 2 visible entries to spin.', resetAll: 'Reset everything', confirmSure: 'Are you sure?', shortcuts: 'Space / Enter: spin · Esc: close', importFail: 'Could not read that file.'
     },
     es: {
       title: 'Ruleta Sí o No - Rueda de Decisiones y Sorteos Aleatorios | YesNoWheel',
@@ -41,7 +41,7 @@
       actionMode: 'Después de cada giro', normal: 'Normal', elimination: 'Eliminación', accumulation: 'Acumulación',
       done: 'Hecho', hideChoice: 'Ocultar opción', hideAll: 'Ocultar todas las iguales', tapReveal: 'Toca para revelar', winnerIs: 'El ganador es', wins: 'victorias',
       setSpin: 'Comportamiento del giro', duration: 'Duración del giro', speed: 'Velocidad del giro', idle: 'Rotación lenta en reposo', setEffects: 'Sonido y efectos', tick: 'Sonido de tic', victory: 'Sonido de victoria', confetti: 'Confeti', dark: 'Tema oscuro', setStyle: 'Estilo de rueda y página', palette: 'Paleta de colores', vibrant: 'Vibrante', pastel: 'Pastel', neon: 'Neón', mono: 'Monocromo', custom: 'Personalizada', pageBg: 'Fondo de la página', resetColor: 'Restablecer', centerText: 'Texto del botón central', centerColor: 'Color del botón central', wheelTitle: 'Título de la rueda', wheelDesc: 'Descripción de la rueda', descPh: 'Descripción opcional',
-      share: 'Compartir e incrustar', copyLink: 'Copiar enlace', copyEmbed: 'Copiar código para incrustar', copied: '¡Copiado!', close: 'Cerrar', minEntries: 'Añade al menos 2 opciones visibles para girar.', resetAll: 'Restablecer todo', confirmSure: '¿Seguro?', shortcuts: 'Espacio / Intro: girar · Esc: cerrar', importFail: 'No se pudo leer el archivo.'
+      share: 'Compartir e incrustar', copyLink: 'Copiar enlace', copyResult: 'Copiar enlace del resultado', noResultYet: 'Gira una vez para compartir un resultado.', copyEmbed: 'Copiar código para incrustar', copied: '¡Copiado!', close: 'Cerrar', minEntries: 'Añade al menos 2 opciones visibles para girar.', resetAll: 'Restablecer todo', confirmSure: '¿Seguro?', shortcuts: 'Espacio / Intro: girar · Esc: cerrar', importFail: 'No se pudo leer el archivo.'
     },
     fr: {
       title: 'Roue Oui ou Non - Roue de Décision et Tirage au Sort | YesNoWheel',
@@ -54,7 +54,7 @@
       actionMode: 'Après chaque tirage', normal: 'Normal', elimination: 'Élimination', accumulation: 'Cumul',
       done: 'Terminé', hideChoice: "Masquer l'option", hideAll: 'Masquer toutes les identiques', tapReveal: 'Touchez pour révéler', winnerIs: 'Le gagnant est', wins: 'victoires',
       setSpin: 'Comportement du tour', duration: 'Durée du tour', speed: 'Vitesse du tour', idle: 'Rotation lente au repos', setEffects: 'Son et effets', tick: 'Son de cliquetis', victory: 'Son de victoire', confetti: 'Confettis', dark: 'Thème sombre', setStyle: 'Style de la roue et de la page', palette: 'Palette de couleurs', vibrant: 'Vive', pastel: 'Pastel', neon: 'Néon', mono: 'Monochrome', custom: 'Personnalisée', pageBg: 'Arrière-plan de la page', resetColor: 'Réinitialiser', centerText: 'Texte du bouton central', centerColor: 'Couleur du bouton central', wheelTitle: 'Titre de la roue', wheelDesc: 'Description de la roue', descPh: 'Description facultative',
-      share: 'Partager et intégrer', copyLink: 'Copier le lien', copyEmbed: "Copier le code d'intégration", copied: 'Copié !', close: 'Fermer', minEntries: 'Ajoutez au moins 2 options visibles pour tourner.', resetAll: 'Tout réinitialiser', confirmSure: 'Êtes-vous sûr ?', shortcuts: 'Espace / Entrée : tourner · Échap : fermer', importFail: 'Impossible de lire ce fichier.'
+      share: 'Partager et intégrer', copyLink: 'Copier le lien', copyResult: 'Copier le lien du résultat', noResultYet: 'Tournez une fois pour partager un résultat.', copyEmbed: "Copier le code d'intégration", copied: 'Copié !', close: 'Fermer', minEntries: 'Ajoutez au moins 2 options visibles pour tourner.', resetAll: 'Tout réinitialiser', confirmSure: 'Êtes-vous sûr ?', shortcuts: 'Espace / Entrée : tourner · Échap : fermer', importFail: 'Impossible de lire ce fichier.'
     },
     de: {
       title: 'Ja oder Nein Rad - Zufallsrad & Entscheidungsrad | YesNoWheel',
@@ -67,7 +67,7 @@
       actionMode: 'Nach jeder Drehung', normal: 'Normal', elimination: 'Ausscheiden', accumulation: 'Zählen',
       done: 'Fertig', hideChoice: 'Auswahl ausblenden', hideAll: 'Alle gleichen ausblenden', tapReveal: 'Zum Aufdecken tippen', winnerIs: 'Der Gewinner ist', wins: 'Siege',
       setSpin: 'Drehverhalten', duration: 'Drehdauer', speed: 'Drehgeschwindigkeit', idle: 'Langsame Leerlaufdrehung', setEffects: 'Ton & Effekte', tick: 'Tickgeräusch', victory: 'Siegesklang', confetti: 'Konfetti', dark: 'Dunkles Design', setStyle: 'Rad- & Seitenstil', palette: 'Farbpalette', vibrant: 'Lebhaft', pastel: 'Pastell', neon: 'Neon', mono: 'Monochrom', custom: 'Eigene', pageBg: 'Seitenhintergrund', resetColor: 'Zurücksetzen', centerText: 'Text der Mitteltaste', centerColor: 'Farbe der Mitteltaste', wheelTitle: 'Titel des Rads', wheelDesc: 'Beschreibung des Rads', descPh: 'Optionale Beschreibung',
-      share: 'Teilen & einbetten', copyLink: 'Link kopieren', copyEmbed: 'Einbettungscode kopieren', copied: 'Kopiert!', close: 'Schließen', minEntries: 'Füge mindestens 2 sichtbare Einträge hinzu, um zu drehen.', resetAll: 'Alles zurücksetzen', confirmSure: 'Bist du sicher?', shortcuts: 'Leertaste / Enter: drehen · Esc: schließen', importFail: 'Die Datei konnte nicht gelesen werden.'
+      share: 'Teilen & einbetten', copyLink: 'Link kopieren', copyResult: 'Ergebnislink kopieren', noResultYet: 'Dreh einmal, um ein Ergebnis zu teilen.', copyEmbed: 'Einbettungscode kopieren', copied: 'Kopiert!', close: 'Schließen', minEntries: 'Füge mindestens 2 sichtbare Einträge hinzu, um zu drehen.', resetAll: 'Alles zurücksetzen', confirmSure: 'Bist du sicher?', shortcuts: 'Leertaste / Enter: drehen · Esc: schließen', importFail: 'Die Datei konnte nicht gelesen werden.'
     },
     pt: {
       title: 'Roleta Sim ou Não - Roda da Sorte e Decisões Aleatórias | YesNoWheel',
@@ -80,7 +80,7 @@
       actionMode: 'Após cada giro', normal: 'Normal', elimination: 'Eliminação', accumulation: 'Acúmulo',
       done: 'Concluir', hideChoice: 'Ocultar opção', hideAll: 'Ocultar todas iguais', tapReveal: 'Toque para revelar', winnerIs: 'O vencedor é', wins: 'vitórias',
       setSpin: 'Comportamento do giro', duration: 'Duração do giro', speed: 'Velocidade do giro', idle: 'Rotação lenta em repouso', setEffects: 'Som e efeitos', tick: 'Som de tique', victory: 'Som de vitória', confetti: 'Confete', dark: 'Tema escuro', setStyle: 'Estilo da roda e da página', palette: 'Paleta de cores', vibrant: 'Vibrante', pastel: 'Pastel', neon: 'Neon', mono: 'Monocromática', custom: 'Personalizada', pageBg: 'Fundo da página', resetColor: 'Redefinir', centerText: 'Texto do botão central', centerColor: 'Cor do botão central', wheelTitle: 'Título da roda', wheelDesc: 'Descrição da roda', descPh: 'Descrição opcional',
-      share: 'Compartilhar e incorporar', copyLink: 'Copiar link', copyEmbed: 'Copiar código de incorporação', copied: 'Copiado!', close: 'Fechar', minEntries: 'Adicione pelo menos 2 opções visíveis para girar.', resetAll: 'Redefinir tudo', confirmSure: 'Tem certeza?', shortcuts: 'Espaço / Enter: girar · Esc: fechar', importFail: 'Não foi possível ler o arquivo.'
+      share: 'Compartilhar e incorporar', copyLink: 'Copiar link', copyResult: 'Copiar link do resultado', noResultYet: 'Gire uma vez para compartilhar um resultado.', copyEmbed: 'Copiar código de incorporação', copied: 'Copiado!', close: 'Fechar', minEntries: 'Adicione pelo menos 2 opções visíveis para girar.', resetAll: 'Redefinir tudo', confirmSure: 'Tem certeza?', shortcuts: 'Espaço / Enter: girar · Esc: fechar', importFail: 'Não foi possível ler o arquivo.'
     },
     it: {
       title: 'Ruota Sì o No - Ruota delle Decisioni e Sorteggi Casuali | YesNoWheel',
@@ -93,7 +93,7 @@
       actionMode: 'Dopo ogni giro', normal: 'Normale', elimination: 'Eliminazione', accumulation: 'Accumulo',
       done: 'Fatto', hideChoice: 'Nascondi scelta', hideAll: 'Nascondi tutte le uguali', tapReveal: 'Tocca per rivelare', winnerIs: 'Il vincitore è', wins: 'vittorie',
       setSpin: 'Comportamento del giro', duration: 'Durata del giro', speed: 'Velocità del giro', idle: 'Rotazione lenta a riposo', setEffects: 'Suoni ed effetti', tick: 'Suono del tic', victory: 'Suono della vittoria', confetti: 'Coriandoli', dark: 'Tema scuro', setStyle: 'Stile di ruota e pagina', palette: 'Tavolozza colori', vibrant: 'Vivace', pastel: 'Pastello', neon: 'Neon', mono: 'Monocromatica', custom: 'Personalizzata', pageBg: 'Sfondo della pagina', resetColor: 'Ripristina', centerText: 'Testo del pulsante centrale', centerColor: 'Colore del pulsante centrale', wheelTitle: 'Titolo della ruota', wheelDesc: 'Descrizione della ruota', descPh: 'Descrizione facoltativa',
-      share: 'Condividi e incorpora', copyLink: 'Copia link', copyEmbed: 'Copia codice di incorporamento', copied: 'Copiato!', close: 'Chiudi', minEntries: 'Aggiungi almeno 2 voci visibili per girare.', resetAll: 'Ripristina tutto', confirmSure: 'Sei sicuro?', shortcuts: 'Spazio / Invio: gira · Esc: chiudi', importFail: 'Impossibile leggere il file.'
+      share: 'Condividi e incorpora', copyLink: 'Copia link', copyResult: 'Copia link del risultato', noResultYet: 'Gira una volta per condividere un risultato.', copyEmbed: 'Copia codice di incorporamento', copied: 'Copiato!', close: 'Chiudi', minEntries: 'Aggiungi almeno 2 voci visibili per girare.', resetAll: 'Ripristina tutto', confirmSure: 'Sei sicuro?', shortcuts: 'Spazio / Invio: gira · Esc: chiudi', importFail: 'Impossibile leggere il file.'
     },
     ja: {
       title: 'イエス・ノールーレット - ランダム決定＆カスタムルーレット | YesNoWheel',
@@ -106,7 +106,7 @@
       actionMode: '回した後の動作', normal: '通常', elimination: '勝ち抜き', accumulation: '集計',
       done: '完了', hideChoice: 'この項目を隠す', hideAll: '同じ項目をすべて隠す', tapReveal: 'タップして表示', winnerIs: '当選は', wins: '勝',
       setSpin: '回転の設定', duration: '回転時間', speed: '回転速度', idle: '待機中のゆっくり回転', setEffects: 'サウンドと演出', tick: 'ティック音', victory: '勝利サウンド', confetti: '紙吹雪', dark: 'ダークテーマ', setStyle: 'ルーレットとページのスタイル', palette: 'カラーパレット', vibrant: 'ビビッド', pastel: 'パステル', neon: 'ネオン', mono: 'モノクロ', custom: 'カスタム', pageBg: 'ページの背景色', resetColor: 'リセット', centerText: '中央ボタンの文字', centerColor: '中央ボタンの色', wheelTitle: 'ルーレットのタイトル', wheelDesc: 'ルーレットの説明', descPh: '説明（任意）',
-      share: '共有と埋め込み', copyLink: '共有リンクをコピー', copyEmbed: '埋め込みコードをコピー', copied: 'コピーしました！', close: '閉じる', minEntries: '回すには表示中の項目が2つ以上必要です。', resetAll: 'すべてリセット', confirmSure: 'よろしいですか？', shortcuts: 'Space / Enter: 回す · Esc: 閉じる', importFail: 'ファイルを読み込めませんでした。'
+      share: '共有と埋め込み', copyLink: '共有リンクをコピー', copyResult: '結果のリンクをコピー', noResultYet: '1回まわすと結果を共有できます。', copyEmbed: '埋め込みコードをコピー', copied: 'コピーしました！', close: '閉じる', minEntries: '回すには表示中の項目が2つ以上必要です。', resetAll: 'すべてリセット', confirmSure: 'よろしいですか？', shortcuts: 'Space / Enter: 回す · Esc: 閉じる', importFail: 'ファイルを読み込めませんでした。'
     },
     ko: {
       title: '예스 노 룰렛 - 랜덤 결정 & 맞춤 돌림판 | YesNoWheel',
@@ -119,7 +119,7 @@
       actionMode: '돌린 후 동작', normal: '일반', elimination: '탈락', accumulation: '누적',
       done: '완료', hideChoice: '이 항목 숨기기', hideAll: '같은 항목 모두 숨기기', tapReveal: '눌러서 확인', winnerIs: '당첨 결과는', wins: '승',
       setSpin: '회전 설정', duration: '회전 시간', speed: '회전 속도', idle: '대기 중 천천히 회전', setEffects: '소리 및 효과', tick: '틱 소리', victory: '승리 사운드', confetti: '색종이', dark: '다크 테마', setStyle: '돌림판 및 페이지 스타일', palette: '색상 팔레트', vibrant: '선명한', pastel: '파스텔', neon: '네온', mono: '모노크롬', custom: '사용자 지정', pageBg: '페이지 배경', resetColor: '초기화', centerText: '중앙 버튼 문구', centerColor: '중앙 버튼 색상', wheelTitle: '돌림판 제목', wheelDesc: '돌림판 설명', descPh: '설명 (선택 사항)',
-      share: '공유 및 삽입', copyLink: '공유 링크 복사', copyEmbed: '삽입 코드 복사', copied: '복사됨!', close: '닫기', minEntries: '돌리려면 표시된 항목이 2개 이상 필요합니다.', resetAll: '모두 초기화', confirmSure: '정말 진행할까요?', shortcuts: 'Space / Enter: 돌리기 · Esc: 닫기', importFail: '파일을 읽을 수 없습니다.'
+      share: '공유 및 삽입', copyLink: '공유 링크 복사', copyResult: '결과 링크 복사', noResultYet: '한 번 돌리면 결과를 공유할 수 있습니다.', copyEmbed: '삽입 코드 복사', copied: '복사됨!', close: '닫기', minEntries: '돌리려면 표시된 항목이 2개 이상 필요합니다.', resetAll: '모두 초기화', confirmSure: '정말 진행할까요?', shortcuts: 'Space / Enter: 돌리기 · Esc: 닫기', importFail: '파일을 읽을 수 없습니다.'
     },
     zh: {
       title: '是非轮盘 - 随机决定与自定义抽签转盘 | YesNoWheel',
@@ -132,7 +132,7 @@
       actionMode: '每次转动之后', normal: '普通', elimination: '淘汰', accumulation: '累计',
       done: '完成', hideChoice: '隐藏该选项', hideAll: '隐藏所有相同项', tapReveal: '点击揭晓', winnerIs: '获胜者是', wins: '次获胜',
       setSpin: '转动设置', duration: '转动时长', speed: '转动速度', idle: '待机时缓慢旋转', setEffects: '声音与特效', tick: '滴答声', victory: '胜利音效', confetti: '彩纸', dark: '深色主题', setStyle: '转盘与页面样式', palette: '配色方案', vibrant: '鲜艳', pastel: '柔和', neon: '霓虹', mono: '单色', custom: '自定义', pageBg: '页面背景', resetColor: '重置', centerText: '中心按钮文字', centerColor: '中心按钮颜色', wheelTitle: '转盘标题', wheelDesc: '转盘描述', descPh: '可选描述',
-      share: '分享与嵌入', copyLink: '复制分享链接', copyEmbed: '复制嵌入代码', copied: '已复制！', close: '关闭', minEntries: '至少需要 2 个可见选项才能转动。', resetAll: '全部重置', confirmSure: '确定吗？', shortcuts: '空格 / 回车：转动 · Esc：关闭', importFail: '无法读取该文件。'
+      share: '分享与嵌入', copyLink: '复制分享链接', copyResult: '复制结果链接', noResultYet: '转一次即可分享结果。', copyEmbed: '复制嵌入代码', copied: '已复制！', close: '关闭', minEntries: '至少需要 2 个可见选项才能转动。', resetAll: '全部重置', confirmSure: '确定吗？', shortcuts: '空格 / 回车：转动 · Esc：关闭', importFail: '无法读取该文件。'
     },
     ar: {
       title: 'عجلة نعم أو لا - قرار عشوائي وعجلة اختيار مخصصة | YesNoWheel',
@@ -145,7 +145,7 @@
       actionMode: 'بعد كل دورة', normal: 'عادي', elimination: 'الإقصاء', accumulation: 'التراكم',
       done: 'تم', hideChoice: 'إخفاء الخيار', hideAll: 'إخفاء كل المتطابقة', tapReveal: 'اضغط للكشف', winnerIs: 'الفائز هو', wins: 'فوز',
       setSpin: 'سلوك الدوران', duration: 'مدة الدوران', speed: 'سرعة الدوران', idle: 'دوران بطيء أثناء الخمول', setEffects: 'الصوت والمؤثرات', tick: 'صوت النقر', victory: 'صوت الفوز', confetti: 'قصاصات ملونة', dark: 'المظهر الداكن', setStyle: 'نمط العجلة والصفحة', palette: 'لوحة الألوان', vibrant: 'زاهية', pastel: 'باستيل', neon: 'نيون', mono: 'أحادية اللون', custom: 'مخصصة', pageBg: 'خلفية الصفحة', resetColor: 'إعادة ضبط', centerText: 'نص الزر المركزي', centerColor: 'لون الزر المركزي', wheelTitle: 'عنوان العجلة', wheelDesc: 'وصف العجلة', descPh: 'وصف اختياري',
-      share: 'المشاركة والتضمين', copyLink: 'نسخ رابط المشاركة', copyEmbed: 'نسخ كود التضمين', copied: 'تم النسخ!', close: 'إغلاق', minEntries: 'أضف خيارين مرئيين على الأقل للدوران.', resetAll: 'إعادة ضبط كل شيء', confirmSure: 'هل أنت متأكد؟', shortcuts: 'مسافة / Enter: دوران · Esc: إغلاق', importFail: 'تعذر قراءة الملف.'
+      share: 'المشاركة والتضمين', copyLink: 'نسخ رابط المشاركة', copyResult: 'نسخ رابط النتيجة', noResultYet: 'أدر العجلة مرة واحدة لمشاركة النتيجة.', copyEmbed: 'نسخ كود التضمين', copied: 'تم النسخ!', close: 'إغلاق', minEntries: 'أضف خيارين مرئيين على الأقل للدوران.', resetAll: 'إعادة ضبط كل شيء', confirmSure: 'هل أنت متأكد؟', shortcuts: 'مسافة / Enter: دوران · Esc: إغلاق', importFail: 'تعذر قراءة الملف.'
     }
   };
 
