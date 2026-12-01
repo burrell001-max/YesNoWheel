@@ -1,7 +1,9 @@
 /* Static-page language switcher.
    The English markup is the source and stays in the HTML. Only the pack for
    the current page and language is fetched, and only when that language is
-   actually selected. No page pack is loaded for English. */
+   actually selected. No page pack is loaded for English. A first visit
+   stays English: the language comes only from ?lang= or an earlier choice
+   made on this site, never from the browser's own locale. */
 (function () {
   'use strict';
   var KEY = 'yesnowheel:lang';
@@ -35,11 +37,6 @@
       var stored = localStorage.getItem(KEY);
       if (stored && has(stored)) return stored;
     } catch (e) { /* private mode */ }
-    var nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-    for (var i = 0; i < nav.length; i++) {
-      var code = String(nav[i]).toLowerCase().split('-')[0];
-      if (has(code)) return code;
-    }
     return 'en';
   }
 

@@ -254,11 +254,6 @@
     if (q && I.has(q)) return q;
     if (shared && shared.l && I.has(shared.l)) return shared.l;
     try { var s = localStorage.getItem(LANGKEY); if (s && I.has(s)) return s; } catch (e) { /* ignore */ }
-    var nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-    for (var i = 0; i < nav.length; i++) {
-      var c = String(nav[i]).toLowerCase().split('-')[0];
-      if (I.has(c)) return c;
-    }
     return 'en';
   }
   var lang = pickLang();
