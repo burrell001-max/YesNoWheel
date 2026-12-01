@@ -300,51 +300,46 @@ gtag('set','ads_data_redaction',true);
   </main>
 
 <div class="guide" lang="en">
-<section><h2>Twenty numbers, one to twenty</h2>
-<p>The wheel loads with the numbers 1 to 20, one per slice, in order. Each number has the same 1-in-20 chance, and a number that has just won is no less likely to win again unless you switch modes.</p>
-<p>Twenty is a useful default because it covers most small draws: a twenty-sided die, a class of twenty, twenty minutes, twenty points. It is also short enough that the labels stay large on a phone.</p>
-</section>
-<hr>
-<section><h2>How to use it</h2>
-<p>Press the spin button, use the space bar, or click the hub at the centre of the wheel. The chosen number fills a pop-up, sized to be read from across a table.</p>
-<ul>
-<li><b>The text view</b> replaces the list. Type 1 to 6 for a die, 1 to 100 for a percentage, or 0 to 9 for digits.</li>
-<li><b>Elimination mode</b> offers Hide choice after each draw, so five spins can give five different numbers. That is the mode for seating orders and unique picks.</li>
-<li><b>Accumulation mode</b> keeps every number in play and counts the draws, which turns the wheel into a visible tally for a quiz.</li>
-<li><b>Weights</b> can double a number's slice when the draw is meant to be biased, for example a handicap in a game.</li>
-</ul>
-</section>
-<hr>
-<section><h2>Five ways to use a number draw</h2>
-<h3>Dice replacement</h3>
-<p>Put 1 to 6 on the wheel and spin instead of rolling. It is useful when a board game has lost its die, and it is visible to everyone at the table, which matters in a game where people suspect each other.</p>
-<h3>Scoring</h3>
-<p>Spin for points after a round: 1 to 20 gives a spread wide enough to matter and small enough to stay fair over a short game.</p>
-<h3>Chore or seat order</h3>
-<p>In elimination mode, spin once per name and read the numbers out as the order. Nobody has to argue about who goes first because the sequence was drawn in front of them.</p>
-<h3>Quiz points</h3>
-<p>Draw a number for how many points the next question is worth, or for how many seconds the team has to answer. It keeps a quiz from settling into the same rhythm.</p>
-<h3>Random pick from a numbered list</h3>
-<p>Number a list of options 1 to 20, spin, and match the result to the number. It is the quickest way to draw from something you cannot easily type out.</p>
-</section>
-<hr>
-<section><h2>What the default range is for</h2>
-<p>1 to 20 is a starting point, not a limit. The wheel does not generate a number between two values you choose; it draws from the list on the wheel. So if you need 1 to 50, put 50 lines in the text view, or type only the numbers that are actually in play.</p>
-<p>Typing a short list is usually better than a wide range. A draw from six options tells everyone what the possibilities are, while a draw from 1 to 100 mostly produces a number that means nothing until someone looks it up.</p>
-</section>
-<hr>
-<section><h2>Related wheels and guides</h2>
-<ul>
-<li><a href="random-letter-generator.html">The letter wheel</a> for word games built on a drawn letter.</li>
-<li><a href="random-name-picker.html">The name picker</a> when the draw is a person rather than a number.</li>
-<li><a href="post-random-generator-uses.html">Six uses for the generators</a> includes a scoring round built on number draws.</li>
-<li><a href="custom-picker-wheel.html">Build a custom wheel</a> to mix numbers with names in one spin.</li>
-<li><a href="post-fair-raffle-name-picker.html">A fair raffle</a> applies the same single draw to ticket numbers, with the record kept where everyone can see it.</li>
-</ul>
-</section>
-<hr>
+<section><h2>When a number wheel beats a die</h2>
+<p>The default list is the whole numbers 1 to 20, one slice each, which is exactly a twenty-sided die with the arithmetic already visible. Reach for it when the draw needs an audience: a classroom calling a question number, a quizmaster picking a round, a group deciding how many minutes until the next break.</p>
+<p>It is the better tool when the range is not a die. Nineteen, thirty-one, or the arbitrary 1 to 57 you need for a seating plan: edit the text view and the wheel redraws, where a physical die would need a different die. It is the wrong tool when you need a number nobody can predict or reproduce, such as a key or a password: browser randomness is not a substitute for a cryptographic source.</p></section>
+    <hr>
+    <section><h2>Worked example: five raffle numbers from twenty, no repeats</h2>
+<ol>
+<li>Keep the default 1 to 20 list. Every slice is the same size, so each number is a 1-in-20 chance on the first spin.</li>
+<li>Switch to Elimination mode. Each winner is hidden after you confirm, so the second spin is a 1-in-19 chance from the remaining numbers.</li>
+<li>Spin five times. You now have five distinct numbers, which is sampling without replacement: the thing a die cannot do, because a die has no memory.</li>
+<li>Export the history as CSV if the numbers have to be checked by someone else.</li>
+<li>If repeats are allowed, turn Elimination off and use Accumulation instead: it keeps all twenty slices live and counts how often each number wins, which is how you show that 7 is not "due" after five spins.</li>
+</ol></section>
+    <hr>
+    <section><h2>What it does differently from other number generators</h2>
+<p><b>Equal by construction:</b> each slice is an equal arc of the wheel, and the winner is drawn with the browser's secure random source before the animation runs, so the spin is decoration and the slice sizes are the odds.</p>
+<p><b>Elimination is the feature most number tools lack:</b> an API or a calculator returns one integer at a time and forgets it. This wheel can draw a set, in order, without repeats, and then prove the order with its history.</p>
+<p><b>The result is legible:</b> a room can watch the pointer stop. A terminal window printing a random integer is not the same social object as a wheel, which matters for quizzes, classrooms and anything with a small prize attached.</p></section>
+    <hr>
+    <section><h2>Ranges, labels and limits</h2>
+<p>Entries are text, so negative numbers, decimals and ranges like 1 to 100 all work if you type or paste them. Up to 500 entries fit. Past roughly forty slices the labels stop being readable on a phone, so for a long numbered list draw from a shorter shortlist or keep the wheel on a large screen.</p></section>
+    <section><h2>Two more draws that come up often</h2>
+<p><b>Quiz rounds.</b> Paste the numbers 1 to 10, switch on Elimination, and draw one number per team before the first question. Nobody can claim their round was easier, because the rounds were allocated before anyone saw a question. Add a written round by pasting 11 as an eleventh slice.</p>
+<p><b>Seating or speaking order.</b> Paste 1 to 24 for a class, or the seat numbers of a hall, and read the draws in order. The number is only a label here: the order the numbers come out is the seating plan, and Elimination means no place is drawn twice.</p></section>
+    <hr>
+    <section><h2>Wheel, die, or a random number API?</h2>
+<table>
+<thead><tr><th>Job</th><th>Best tool</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>A draw a room has to believe</td><td>This wheel</td><td>Everyone watches the pointer stop, and the history records the order.</td></tr>
+<tr><td>Five numbers with no repeats</td><td>This wheel, Elimination on</td><td>A die cannot remove a face after it has landed.</td></tr>
+<tr><td>A range a die cannot reach</td><td>This wheel with a pasted list</td><td>Editing the text view is faster than finding a 57-sided object.</td></tr>
+<tr><td>A secret nobody can predict</td><td>Your operating system's random source</td><td>A page and a wheel are a user interface, not a cryptographic generator.</td></tr>
+</tbody>
+</table></section>
+    <section><h2>Reading a result honestly</h2>
+<p>Each spin is independent unless Elimination is on, so the wheel has no memory of the numbers it has already produced. Five results in a row that look clustered are not evidence of a broken wheel: with twenty slices, the chance of any specific number on any spin is 1 in 20, and a short run of them says nothing about the next spin.</p>
+<p>That is also why Accumulation is a demonstration rather than a forecast. It counts what happened; it does not tell you which number is due. If you want the draw to be checkable afterwards, export the history instead and keep the CSV with the results, which is the difference between a draw and an anecdote.</p></section>
     <hr>
     <section><h2>Questions people ask</h2><details><summary>Can I change the range?</summary><p>Yes. Edit the list in the text view: 1 to 6 for a die, 1 to 100 for a percentage, or any set of numbers you need.</p></details><details><summary>Does it avoid repeating a number?</summary><p>Not in normal mode; each spin is independent. Elimination mode offers Hide choice once a number wins, so a run of draws cannot repeat.</p></details><details><summary>Can I draw two numbers at once?</summary><p>Not in one spin. Spin twice, or use elimination mode so the second draw cannot match the first.</p></details><details><summary>Is the draw truly random?</summary><p>The wheel picks a slice with your browser's random number generator and then animates to it. It is fine for games and classroom use; it is not a certified lottery draw.</p></details><details><summary>Can I make some numbers more likely?</summary><p>Yes, with weights. A number with weight two gets twice the chance of a number with weight one.</p></details><details><summary>Is the number wheel free?</summary><p>Yes, with no account and no limit on spins.</p></details></section>
+
   </div>
 
 <footer class="sitefoot"><div class="cols">
