@@ -201,6 +201,7 @@
 
   var hashParams = new URLSearchParams(location.hash.replace(/^#/, ''));
   var embed = hashParams.get('embed') === '1';
+  var langPicked = false; // true only after the visitor uses the language menu
   var shared = null;
   if (hashParams.get('s')) { try { shared = decodeShare(hashParams.get('s')); } catch (e) { shared = null; } }
 
@@ -410,10 +411,16 @@
     applyGuidePack();
     $('#langSelect').value = lang;
     try { localStorage.setItem(LANGKEY, lang); } catch (e) { /* ignore */ }
+    /* The address bar only carries a language after an explicit choice, or when
+       the page was opened with ?lang=. Rewriting it on every load produced ten
+       duplicate URLs for one English page. */
     try {
       var u = new URL(location.href);
-      u.searchParams.set('lang', lang);
-      history.replaceState(null, '', u.toString());
+      if (langPicked || u.searchParams.has('lang')) {
+        if (lang === 'en') u.searchParams.delete('lang');
+        else u.searchParams.set('lang', lang);
+      }
+      if (u.toString() !== location.href) history.replaceState(null, '', u.toString());
     } catch (e) { /* file:// or sandboxed frame */ }
     invalidate();
     renderAll();
@@ -1407,6 +1414,7 @@
     var sel = $('#langSelect');
     sel.innerHTML = I.LANGS.map(function (l) { return '<option value="' + l.code + '">' + esc(l.name) + '</option>'; }).join('');
     sel.addEventListener('change', function () {
+      langPicked = true;
       lang = sel.value;
       applyI18n();
       if (drawerOpen()) updateShare();
@@ -1710,7 +1718,17 @@
   }
 
   /* ------------------------------------------------------------------ boot */
-  if (embed) document.body.classList.add('embed');
+  if (embed) {
+    document.body.classList.add('embed');
+    /* Belt and braces: an embedded wheel must never hold an ad slot, even if
+       Auto ads injects one after the pause guard has run. */
+    var stripAds = function () {
+      var slots = document.querySelectorAll('ins.adsbygoogle');
+      for (var i = 0; i < slots.length; i++) slots[i].remove();
+    };
+    stripAds();
+    if (window.MutationObserver) new MutationObserver(stripAds).observe(document.body, { childList: true });
+  }
   bindEvents();
   applyI18n();
   trackPage();

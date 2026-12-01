@@ -17,7 +17,7 @@ I18NC.chrome = {
     footFeedback: 'Feedback & Contact', footPrivacy: 'Privacy Policy',
     footTerms: 'Terms and Conditions', footCookies: 'Cookie Policy',
     footAnalytics: 'Analytics',
-    footAnalyticsNote: 'GoatCounter measures aggregate pageviews without advertising cookies.'
+    footAnalyticsNote: 'Google Analytics and GoatCounter measure aggregate pageviews.'
   },
   es: {
     bannerTitle: 'Ruleta Sí o No', bannerTag: 'Gírala, confía y sigue adelante.',
@@ -29,7 +29,7 @@ I18NC.chrome = {
     footFeedback: 'Comentarios y contacto', footPrivacy: 'Política de privacidad',
     footTerms: 'Términos y condiciones', footCookies: 'Política de cookies',
     footAnalytics: 'Analítica',
-    footAnalyticsNote: 'GoatCounter mide las páginas vistas agregadas sin cookies publicitarias.'
+    footAnalyticsNote: 'Google Analytics y GoatCounter miden las páginas vistas agregadas.'
   },
   fr: {
     bannerTitle: 'Roue Oui ou Non', bannerTag: 'Tournez, faites confiance, avancez.',
@@ -41,7 +41,7 @@ I18NC.chrome = {
     footFeedback: 'Avis et contact', footPrivacy: 'Politique de confidentialité',
     footTerms: 'Conditions générales', footCookies: 'Politique de cookies',
     footAnalytics: 'Analyse',
-    footAnalyticsNote: 'GoatCounter mesure les pages vues agrégées sans cookies publicitaires.'
+    footAnalyticsNote: 'Google Analytics et GoatCounter mesurent les pages vues agrégées.'
   },
   de: {
     bannerTitle: 'Ja oder Nein Rad', bannerTag: 'Drehen, vertrauen, weitermachen.',
@@ -53,7 +53,7 @@ I18NC.chrome = {
     footFeedback: 'Feedback & Kontakt', footPrivacy: 'Datenschutzerklärung',
     footTerms: 'AGB', footCookies: 'Cookie-Richtlinie',
     footAnalytics: 'Analyse',
-    footAnalyticsNote: 'GoatCounter misst aggregierte Seitenaufrufe ohne Werbe-Cookies.'
+    footAnalyticsNote: 'Google Analytics und GoatCounter messen aggregierte Seitenaufrufe.'
   },
   pt: {
     bannerTitle: 'Roleta Sim ou Não', bannerTag: 'Gire, confie, siga em frente.',
@@ -65,7 +65,7 @@ I18NC.chrome = {
     footFeedback: 'Comentários e contato', footPrivacy: 'Política de privacidade',
     footTerms: 'Termos e condições', footCookies: 'Política de cookies',
     footAnalytics: 'Análise',
-    footAnalyticsNote: 'O GoatCounter mede visualizações agregadas sem cookies publicitários.'
+    footAnalyticsNote: 'O Google Analytics e o GoatCounter medem visualizações agregadas.'
   },
   it: {
     bannerTitle: 'Ruota Sì o No', bannerTag: 'Gira, fidati, vai avanti.',
@@ -77,7 +77,7 @@ I18NC.chrome = {
     footFeedback: 'Feedback e contatti', footPrivacy: 'Informativa sulla privacy',
     footTerms: 'Termini e condizioni', footCookies: 'Informativa sui cookie',
     footAnalytics: 'Analisi',
-    footAnalyticsNote: 'GoatCounter misura le visualizzazioni aggregate senza cookie pubblicitari.'
+    footAnalyticsNote: 'Google Analytics e GoatCounter misurano le visualizzazioni aggregate.'
   },
   ja: {
     bannerTitle: 'イエス・ノールーレット', bannerTag: '回して、信じて、次へ進もう。',
@@ -89,7 +89,7 @@ I18NC.chrome = {
     footFeedback: 'フィードバックとお問い合わせ', footPrivacy: 'プライバシーポリシー',
     footTerms: '利用規約', footCookies: 'Cookieポリシー',
     footAnalytics: 'アクセス解析',
-    footAnalyticsNote: 'GoatCounterは広告Cookieを使わず、集計したページビューを測定します。'
+    footAnalyticsNote: 'Google Analytics と GoatCounter がページビューを集計しています。'
   },
   ko: {
     bannerTitle: '예스 노 룰렛', bannerTag: '돌리고, 믿고, 다음으로.',
@@ -101,7 +101,7 @@ I18NC.chrome = {
     footFeedback: '피드백 및 문의', footPrivacy: '개인정보 처리방침',
     footTerms: '이용약관', footCookies: '쿠키 정책',
     footAnalytics: '분석',
-    footAnalyticsNote: 'GoatCounter는 광고 쿠키 없이 집계된 페이지뷰를 측정합니다.'
+    footAnalyticsNote: 'Google Analytics와 GoatCounter가 집계된 페이지뷰를 측정합니다.'
   },
   zh: {
     bannerTitle: '是/否转盘', bannerTag: '转一下，相信它，继续前进。',
@@ -113,7 +113,7 @@ I18NC.chrome = {
     footFeedback: '反馈与联系', footPrivacy: '隐私政策',
     footTerms: '条款和条件', footCookies: 'Cookie 政策',
     footAnalytics: '分析',
-    footAnalyticsNote: 'GoatCounter 用于统计汇总浏览量，不使用广告 Cookie。'
+    footAnalyticsNote: 'Google Analytics 与 GoatCounter 统计汇总的页面浏览量。'
   },
   ar: {
     bannerTitle: 'عجلة نعم أو لا', bannerTag: 'أدِرها، ثِق بها، ثم تابع.',
@@ -125,6 +125,6 @@ I18NC.chrome = {
     footFeedback: 'الملاحظات والاتصال', footPrivacy: 'سياسة الخصوصية',
     footTerms: 'الشروط والأحكام', footCookies: 'سياسة ملفات تعريف الارتباط',
     footAnalytics: 'التحليلات',
-    footAnalyticsNote: 'يقيس GoatCounter مشاهدات الصفحات المجمّعة دون ملفات تعريف ارتباط إعلانية.'
+    footAnalyticsNote: 'يقيس Google Analytics وGoatCounter مشاهدات الصفحات المجمّعة.'
   }
 };

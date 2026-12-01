@@ -9,9 +9,24 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
 gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
 </script>
-<!-- AdSense: static tag, so the review crawler finds it in the HTML source. -->
+<!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
 <meta name="google-adsense-account" content="ca-pub-5783852883880667">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667" crossorigin="anonymous"></script>
+<script>
+  (function () {
+    /* AdSense. Inside the iframe embed no ad tag is loaded at all: AdSense does
+       not permit ad code or ad requests in frames. */
+    if (/[#&?]embed=1/.test(location.href)) {
+      window.adsbygoogle = window.adsbygoogle || [];
+      window.adsbygoogle.pauseAdRequests = 1;
+      return;
+    }
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667';
+    document.head.appendChild(s);
+  })();
+</script>
 <!-- Analytics (gtag.js) is loaded after first paint by tags.js. -->
 <script src="tags.js" defer></script>
 
@@ -167,6 +182,6 @@ gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_persona
 </div>
 <p class="foot-analytics"><b data-i18n="footAnalytics">Analytics</b> <span data-i18n="footAnalyticsNote">GoatCounter measures aggregate pageviews without advertising cookies.</span></p>
 </footer>
-<script src="i18n-chrome.js?v=20261130c" defer></script>
+<script src="i18n-chrome.js?v=20261201" defer></script>
 <script src="site-i18n.js?v=20261130c" defer></script>
 </body></html>
