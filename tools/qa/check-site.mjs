@@ -25,7 +25,7 @@ const ADSENSE_HOST = 'pagead2.googlesyndication.com';
 const ADSENSE_CLIENT = 'ca-pub-5783852883880667';
 
 /* Pages that carry no publisher content. AdSense does not allow ads on these,
-   so they keep the account meta and must not load the loader. */
+   so they keep the account meta, load no loader and hold no ad slot. */
 const NO_ADS_PAGES = new Set(['about.html', 'contact.html', 'cookies.html', 'privacy.html', 'terms.html']);
 
 /* Pages that legitimately break one of the rules below. Each one is named with
@@ -191,12 +191,14 @@ for (const [name, { html }] of pages) {
 
   /* AdSense: the account meta on every page. Pages with no publisher content
      (about, contact, cookie and legal pages) keep the meta so the account stays
-     verified, but must not load the loader, because AdSense does not allow ads
-     there. The owner's error page carries neither, which is why it is exempt. */
+     verified, but must not load the loader or reserve an ad slot, because
+     AdSense does not allow ads there. The owner's error page carries none of
+     this, which is why it is exempt. */
   if (!exempt.includes('no ad tag')) {
     if (!html.includes(`name="google-adsense-account" content="${ADSENSE_CLIENT}"`)) fail(name, 'no AdSense account meta tag');
     if (NO_ADS_PAGES.has(name)) {
       if (html.includes(ADSENSE_HOST)) fail(name, 'loads the AdSense loader, but this page has no publisher content for ads');
+      if (/class="[^"]*\bad-slot\b/.test(html)) fail(name, 'has an ad slot, but this page has no publisher content to put an ad beside');
     } else if (!html.includes(ADSENSE_HOST)) {
       fail(name, 'the AdSense loader is missing, so no ad can ever fill');
     }
