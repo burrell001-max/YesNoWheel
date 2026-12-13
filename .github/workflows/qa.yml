@@ -1,0 +1,29 @@
+name: QA
+
+# Runs the static page check on every change to main and on every pull request
+# aimed at it. The check needs no build step and no dependency: the site stays
+# plain HTML, CSS and JavaScript, and the script reads the files as they are.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check-site:
+    name: Check pages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run the page check
+        run: node tools/qa/check-site.mjs
