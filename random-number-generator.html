@@ -299,6 +299,11 @@ gtag('set','ads_data_redaction',true);
     </aside>
   </main>
 
+<aside class="ad-slot" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+  <div class="ad-slot-box" data-ad-slot="below-wheel"><!-- Ad unit goes here. Height is reserved in style.css, so a late ad cannot move the wheel or the SPIN button. --></div>
+</aside>
+
 <div class="guide" lang="en">
 <section><h2>When a number wheel beats a die</h2>
 <p>The default list is the whole numbers 1 to 20, one slice each, which is exactly a twenty-sided die with the arithmetic already visible. Reach for it when the draw needs an audience: a classroom calling a question number, a quizmaster picking a round, a group deciding how many minutes until the next break.</p>
@@ -337,6 +342,39 @@ gtag('set','ads_data_redaction',true);
     <section><h2>Reading a result honestly</h2>
 <p>Each spin is independent unless Elimination is on, so the wheel has no memory of the numbers it has already produced. Five results in a row that look clustered are not evidence of a broken wheel: with twenty slices, the chance of any specific number on any spin is 1 in 20, and a short run of them says nothing about the next spin.</p>
 <p>That is also why Accumulation is a demonstration rather than a forecast. It counts what happened; it does not tell you which number is due. If you want the draw to be checkable afterwards, export the history instead and keep the CSV with the results, which is the difference between a draw and an anecdote.</p></section>
+    <hr>
+    <section><h2>Weighted number draws, worked out</h2>
+<p>Equal slices are the default because most number draws assume equal chances. Weights are for the draws where numbers stand for different amounts: a die face that should come up more often, a score value that should be rare, a prize tier that should be unlikely. The maths is the same as any weighted list, and it is worth writing down before the first spin.</p>
+<p>The chance of a number is its weight divided by the sum of all weights. Six faces with weight 1 each give 1 in 6, about 16.7 per cent. Put a weight of 2 on the six and the total becomes 7, so the six wins 2 in 7, about 28.6 per cent, and every other face drops to about 14.3 per cent. Doubling one face nearly doubles its share and quietly costs the other five about 2.4 points each.</p>
+<h3>A weighted die, in a table</h3>
+<table>
+<thead><tr><th>Face</th><th>Weight</th><th>Chance per spin</th><th>Wins in 100 spins</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>2</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>3</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>4</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>5</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>6</td><td>2</td><td>28.6%</td><td>about 29</td></tr>
+</tbody>
+</table>
+<h3>Expected results over a hundred spins</h3>
+<p>With 1 to 20 and equal slices, a hundred spins should give each number about five wins, and one number landing eight or ten times is normal variation rather than a fault. That is what Accumulation mode is for: it shows the shape of a run instead of one result. What it does not do is make a number &quot;due&quot;; the wheel has no memory, so the twentieth spin after nineteen misses is still 1 in 20.</p>
+<p>If you need a draw a room can check afterwards, export the history as CSV. A list of results with times is evidence; &quot;I remember it landed on 14&quot; is not. The wider explanation is in <a href="post-weighted-probability-wheel.html">weighted probability on a wheel</a>.</p></section>
+    <hr>
+    <section><h2>A classroom and team framework for number draws</h2>
+<ol>
+<li><b>Number the pool, not the people.</b> Teams become 1 to 6, rounds become 1 to 10, seats become 1 to 30. The wheel then picks a label everyone can read without a name on screen, which matters when the draw is projected.</li>
+<li><b>Draw the order before the content.</b> Assign rounds or teams first, so nobody can claim their round was easier after seeing the questions. Elimination mode gives each team one number and no repeats.</li>
+<li><b>Decide what the number means.</b> A draw for a question number, a draw for minutes until the break and a draw for a prize are three different promises. Say which one is running.</li>
+<li><b>Keep one wheel per job.</b> A 1 to 10 quiz wheel and a 1 to 30 seating wheel are separate saved lists, not one list edited between spins.</li>
+<li><b>Record anything with a prize.</b> Export the history before the winners leave the room.</li>
+</ol>
+<h3>Two routines that work</h3>
+<p><b>The round draw.</b> Paste 1 to 8, switch on Elimination, and draw one number per team before the first question. Each team gets its round, and the draw is finished in under a minute.</p>
+<p><b>The pacing draw.</b> Paste 5, 10, 15 and 20, spin once for the length of the next activity, and set a visible timer. It sounds like a gimmick until you notice that a group accepts a drawn 15 minutes more readily than an announced 15 minutes.</p>
+<h3>Draws without replacement, in one sentence</h3>
+<p>With elimination on, the pool shrinks: 1 in 20 for the first number, 1 in 19 for the second, and the same number cannot appear twice. With it off, every spin is 1 in 20 again. Neither is more random; they answer different questions, and the difference is worth saying out loud before the first spin. The comparison is set out in <a href="post-fair-random-selection-methods.html">fair random selection methods</a>.</p></section>
     <hr>
     <section><h2>Questions people ask</h2><details><summary>Can I change the range?</summary><p>Yes. Edit the list in the text view: 1 to 6 for a die, 1 to 100 for a percentage, or any set of numbers you need.</p></details><details><summary>Does it avoid repeating a number?</summary><p>Not in normal mode; each spin is independent. Elimination mode offers Hide choice once a number wins, so a run of draws cannot repeat.</p></details><details><summary>Can I draw two numbers at once?</summary><p>Not in one spin. Spin twice, or use elimination mode so the second draw cannot match the first.</p></details><details><summary>Is the draw truly random?</summary><p>The wheel picks a slice with your browser's random number generator and then animates to it. It is fine for games and classroom use; it is not a certified lottery draw.</p></details><details><summary>Can I make some numbers more likely?</summary><p>Yes, with weights. A number with weight two gets twice the chance of a number with weight one.</p></details><details><summary>Is the number wheel free?</summary><p>Yes, with no account and no limit on spins.</p></details></section>
 

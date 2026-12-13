@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<!-- Consent Mode v2: denied by default in the EEA, the UK and Switzerland, granted
+     elsewhere. Google's consent message, delivered by the AdSense tag below, shows
+     the choice and updates these signals. -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+gtag('set','ads_data_redaction',true);
+</script>
+<!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
+<meta name="google-adsense-account" content="ca-pub-5783852883880667">
+<script>
+  (function () {
+    /* AdSense. Inside the iframe embed no ad tag is loaded at all: AdSense does
+       not permit ad code or ad requests in frames. */
+    if (/[#&?]embed=1/.test(location.href)) {
+      window.adsbygoogle = window.adsbygoogle || [];
+      window.adsbygoogle.pauseAdRequests = 1;
+      return;
+    }
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667';
+    document.head.appendChild(s);
+  })();
+</script>
+<!-- Analytics (gtag.js) is loaded after first paint by tags.js. -->
+<script src="tags.js" defer></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fair Random Selection: Four Methods and When Each Is Fair | YesNoWheel</title>
+<meta name="description" content="How to run a draw nobody can argue with: with and without replacement, weighted tickets and grouped draws, plus the five checks that make a result defensible.">
+<link rel="canonical" href="https://yesnowheel.xyz/post-fair-random-selection-methods.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="YesNoWheel">
+  <meta property="og:title" content="Fair Random Selection: Four Methods and When Each Is Fair | YesNoWheel">
+  <meta property="og:description" content="How to run a draw nobody can argue with: with and without replacement, weighted tickets and grouped draws, plus the five checks that make a result defensible.">
+  <meta property="og:url" content="https://yesnowheel.xyz/post-fair-random-selection-methods.html">
+  <meta property="og:image" content="https://yesnowheel.xyz/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YesNoWheel — the free Yes or No decision wheel">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fair Random Selection: Four Methods and When Each Is Fair | YesNoWheel">
+  <meta name="twitter:description" content="How to run a draw nobody can argue with: with and without replacement, weighted tickets and grouped draws, plus the five checks that make a result defensible.">
+  <meta name="twitter:image" content="https://yesnowheel.xyz/og-image.png">
+<meta name="theme-color" content="#7a4dff">
+<link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-grotesque-latin.woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="blog.css">
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Fair Random Selection: Four Methods and When Each One Is Fair",
+      "description": "How to run a draw nobody can argue with: with and without replacement, weighted tickets and grouped draws, plus the five checks that make a result defensible.",
+      "url": "https://yesnowheel.xyz/post-fair-random-selection-methods.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yesnowheel.xyz/post-fair-random-selection-methods.html"
+      },
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Person",
+        "name": "Kent B. Williams",
+        "url": "https://yesnowheel.xyz/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "YesNoWheel",
+        "url": "https://yesnowheel.xyz/"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "YesNoWheel",
+          "item": "https://yesnowheel.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://yesnowheel.xyz/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fair Random Selection: Four Methods and When Each One Is Fair",
+          "item": "https://yesnowheel.xyz/post-fair-random-selection-methods.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script data-goatcounter="https://yesno.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#7a4dff"/><path d="M32 32V2a30 30 0 0 1 30 30z" fill="#47d6a4"/><path d="M32 32H2A30 30 0 0 1 32 2z" fill="#ffc82e"/><path d="M32 32l21 21A30 30 0 0 1 32 62z" fill="#ff6a55"/><circle cx="32" cy="32" r="30" fill="none" stroke="#1d1633" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#fff" stroke="#1d1633" stroke-width="3"/></svg><span>YesNoWheel</span></a>
+<nav class="topnav" aria-label="Main"><a class="nav-btn" href="./" data-i18n="navWheel">Wheel</a><a class="nav-btn" href="tools.html" data-i18n="navTools">Tools</a><a class="nav-btn share" href="blog.html" data-i18n="navBlog">Blog</a></nav></header>
+<main class="blog article"><p class="crumb"><a href="blog.html" data-i18n="footBlog">Blog</a> / Fair Random Selection: Four Methods and When Each One Is Fair</p>
+<div class="hero-art" style="--c:#47d6a4"><span>⚖️</span></div>
+<h1>Fair Random Selection: Four Methods and When Each One Is Fair</h1><p class="meta">Last updated: December 13, 2026</p>
+<p class="byline">By <a href="about.html#who-runs-this-site">Kent B. Williams</a></p><p class="lead">A draw is not fair because it used a wheel. It is fair when the method fits the question, the rules were stated before the first spin, and the result can be checked afterwards. This guide sets out the four methods people actually use and the checks that separate a draw from a decision wearing a costume.</p>
+
+<div class="trybox"><b>Try it</b><p><a href="random-name-picker.html">Open the name wheel</a>. Paste the list, choose the mode that matches your rule, and spin where the people affected can see the screen.</p></div>
+<h2>What fair means before you spin</h2>
+<p>Four conditions carry almost all of the weight, and none of them is about the random number generator.</p>
+<ul>
+<li><b>Equal units.</b> One entry per person, ticket or item, unless the published rules say otherwise.</li>
+<li><b>A stated method.</b> Everyone knows whether winners leave the list, and whether some entries carry more chances.</li>
+<li><b>A visible pool.</b> The list is shown before the draw, so a missing or duplicated name is caught in time.</li>
+<li><b>A recorded result.</b> The outcome is written down or exported, so it can be checked later.</li>
+</ul>
+<p>Get those four right and even a modest tool produces a draw people accept. Get them wrong and the best random source in the world will still be argued with, because the argument was never about the numbers.</p>
+
+<h2>Method 1: every draw stands alone</h2>
+<p>Each spin chooses from the full list, so the chance of any entry stays the same and repeats are possible. With 24 names, every name has a 1-in-24 chance on every spin, including a name that just won.</p>
+<p>This is the correct method when everyone stays in play: a raffle where tickets go back in the hat after a win, a roll-call where anyone may be asked again, and any spin where a repeat is a coincidence rather than an unfairness. It is the wrong method for a rota, because a repeat there means someone does the job twice while somebody else never does it.</p>
+
+<h2>Method 2: winners leave the list</h2>
+<p>Each confirmed winner is removed, so the pool shrinks and everyone left gains a slightly better chance. This is a draw without replacement, and it is the method behind seating plans, presentation order, group allocation and prize rounds with a one-prize-per-person rule.</p>
+<table>
+<thead><tr><th>Draw</th><th>Names left</th><th>Chance for each name</th></tr></thead>
+<tbody>
+<tr><td>1st</td><td>24</td><td>1 in 24, 4.2%</td></tr>
+<tr><td>2nd</td><td>23</td><td>1 in 23, 4.3%</td></tr>
+<tr><td>12th</td><td>13</td><td>1 in 13, 7.7%</td></tr>
+<tr><td>24th</td><td>1</td><td>1 in 1, 100%</td></tr>
+</tbody>
+</table>
+<p>The important property is not the changing percentage; it is the guarantee. After 24 draws with elimination on, every name has appeared exactly once. That is the sentence you can say to a room, and it is the reason elimination mode exists.</p>
+
+<h2>Method 3: weighted entries</h2>
+<p>A weight gives an entry a larger share of the wheel. The chance is the entry's weight divided by the total of all weights, so the arithmetic is simple but the result surprises people.</p>
+<table>
+<thead><tr><th>Entry</th><th>Weight</th><th>Share of the wheel</th></tr></thead>
+<tbody>
+<tr><td>Ada</td><td>6</td><td>6 of 14, 42.9%</td></tr>
+<tr><td>Ben</td><td>6</td><td>6 of 14, 42.9%</td></tr>
+<tr><td>Cara</td><td>1</td><td>1 of 14, 7.1%</td></tr>
+<tr><td>Di</td><td>1</td><td>1 of 14, 7.1%</td></tr>
+</tbody>
+</table>
+<p>Four names, but not four equal chances. That is fair for a ticket raffle and unfair for a workplace allocation, where every colleague should hold one entry. The test is simple: is there a concrete reason for the difference that the participants would accept if you said it out loud? Tickets sold, shifts worked, points scored are reasons. Liking an option more is a preference, and a wheel is a strange way to disguise one.</p>
+<p>A weight of 0 removes an entry from the draw while keeping it in the list, which is useful for a name that should sit out one round without being deleted.</p>
+
+<h2>Method 4: draw by group, then by order</h2>
+<p>Split the pool into groups, draw one entry from each group, then draw the order. Schools use it to guarantee a mix of classes. Teams use it to avoid a first round made up of four people from the same office, which is statistically fine and socially terrible.</p>
+<p>This is sometimes called a stratified draw. The value is not a better random source; it is a constraint on the outcome. You are deliberately giving up some randomness to guarantee representation, and that is a legitimate trade as long as you say so first.</p>
+
+<h2>The five checks a draw has to pass</h2>
+<ol>
+<li><b>Read the list.</b> Duplicates and misspellings are the two most common reasons a draw is disputed, and both are visible before the first spin.</li>
+<li><b>Check the units.</b> One entry per person, or one per ticket? Mixing the two is the fastest way to produce a draw that looks rigged.</li>
+<li><b>State the mode.</b> Repeats allowed, or winners leave. Two sentences, said before the spin, prevent most of the argument.</li>
+<li><b>Spin in public.</b> A draw nobody watched is a claim, not a record. On a call, share the screen; in a room, project it.</li>
+<li><b>Save the result.</b> Export the history as CSV if there is a prize, a rota or a rule attached. A written order is what turns a moment into a record.</li>
+</ol>
+
+<h2>The four ways draws usually go wrong</h2>
+<p><b>The re-spin.</b> Accepting a second spin because the first result was unwelcome. This is not a draw any more; it is a negotiation with a spinner in front of it. If one re-spin is allowed, decide that before the first spin and allow it for everyone.</p>
+<p><b>The changing rule.</b> Announcing "one prize per person" only after a family wins twice. Rules exist before results; anything decided afterwards is a different draw.</p>
+<p><b>The hidden weight.</b> A weighted wheel nobody was told about. The slices may show the difference, but if the participants did not know to look, the effect is the same as a silent decision.</p>
+<p><b>The wrong tool.</b> Drawing for work that is not interchangeable. If one person is clearly better suited to a task, a random assignment is not fair, it is random. Use a rota or a stated reason instead.</p>
+
+<h2>Choosing a method in one minute</h2>
+<table>
+<thead><tr><th>Question</th><th>Method</th></tr></thead>
+<tbody>
+<tr><td>Can the same person win twice?</td><td>Every draw stands alone</td></tr>
+<tr><td>Must everyone get exactly one turn?</td><td>Winners leave the list</td></tr>
+<tr><td>Do entries hold different numbers of tickets?</td><td>Weighted entries</td></tr>
+<tr><td>Must every class, team or region be represented?</td><td>Draw by group, then order</td></tr>
+<tr><td>Is one option clearly better suited?</td><td>None of these: use a rota or a reason</td></tr>
+</tbody>
+</table>
+<p>Whichever row you land on, the same three things make the draw hold: a visible list, a stated rule and a saved result. The wheel is the quick part. Those three are the part that stops the argument.</p>
+
+<div class="cta"><b>Run your draw</b><p>Paste the list, choose the mode, and spin once in front of the people it affects.</p><a class="btn primary big" href="random-name-picker.html">Open the name wheel</a></div>
+<p class="next">Next: <a href="post-weighted-probability-wheel.html">Weighted Probability on a Wheel, Explained With Numbers</a></p>
+
+<section class="related"><h2>Related posts</h2><p>These three take the next step: the arithmetic behind a weighted draw, a decision framework for classrooms and teams, and the record-keeping a prize draw needs.</p><ul>
+<li><a href="post-weighted-probability-wheel.html">weighted probability, with worked numbers</a></li>
+<li><a href="post-classroom-team-decision-frameworks.html">vote, talk or spin: a team framework</a></li>
+<li><a href="post-fair-raffle-name-picker.html">running a raffle the room can verify</a></li>
+</ul></section>
+<aside class="ad-slot" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+  <div class="ad-slot-box" data-ad-slot="below-article"><!-- Ad unit goes here. Height is reserved in style.css, so a late ad cannot move the text. --></div>
+</aside>
+</main>
+<footer class="sitefoot"><div class="cols">
+<div><b>YesNoWheel</b>&copy; 2026</div>
+<div><b data-i18n="footExplore">Explore</b><a href="tools.html" data-i18n="footTools">Tools</a><a href="blog.html" data-i18n="footBlog">Blog</a><a href="resources.html" data-i18n="footResources">Resources</a><a href="about.html" data-i18n="footAbout">About</a></div>
+<div><b data-i18n="footHelp">Help</b><a href="contact.html" data-i18n="footFeedback">Feedback &amp; Contact</a></div>
+<div><b data-i18n="footLegal">Legal</b><a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a><a href="terms.html" data-i18n="footTerms">Terms and Conditions</a><a href="cookies.html" data-i18n="footCookies">Cookie Policy</a></div>
+</div>
+<p class="foot-analytics"><b data-i18n="footAnalytics">Analytics</b> <span data-i18n="footAnalyticsNote">Google Analytics and GoatCounter measure aggregate pageviews.</span></p>
+</footer>
+<script src="i18n-chrome.js?v=20261201" defer></script>
+<script src="site-i18n.js?v=20261202" defer></script>
+</body></html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<!-- Consent Mode v2: denied by default in the EEA, the UK and Switzerland, granted
+     elsewhere. Google's consent message, delivered by the AdSense tag below, shows
+     the choice and updates these signals. -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
+gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+gtag('set','ads_data_redaction',true);
+</script>
+<!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
+<meta name="google-adsense-account" content="ca-pub-5783852883880667">
+<script>
+  (function () {
+    /* AdSense. Inside the iframe embed no ad tag is loaded at all: AdSense does
+       not permit ad code or ad requests in frames. */
+    if (/[#&?]embed=1/.test(location.href)) {
+      window.adsbygoogle = window.adsbygoogle || [];
+      window.adsbygoogle.pauseAdRequests = 1;
+      return;
+    }
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667';
+    document.head.appendChild(s);
+  })();
+</script>
+<!-- Analytics (gtag.js) is loaded after first paint by tags.js. -->
+<script src="tags.js" defer></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weighted Probability on a Wheel, Explained With Numbers | YesNoWheel</title>
+<meta name="description" content="How weights change the odds on a picker wheel, with worked examples: the weight-to-percentage formula, ticket raffles, weighted dice and what 100 spins looks like.">
+<link rel="canonical" href="https://yesnowheel.xyz/post-weighted-probability-wheel.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="YesNoWheel">
+  <meta property="og:title" content="Weighted Probability on a Wheel, Explained With Numbers | YesNoWheel">
+  <meta property="og:description" content="How weights change the odds on a picker wheel, with worked examples: the weight-to-percentage formula, ticket raffles, weighted dice and what 100 spins looks like.">
+  <meta property="og:url" content="https://yesnowheel.xyz/post-weighted-probability-wheel.html">
+  <meta property="og:image" content="https://yesnowheel.xyz/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YesNoWheel — the free Yes or No decision wheel">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Weighted Probability on a Wheel, Explained With Numbers | YesNoWheel">
+  <meta name="twitter:description" content="How weights change the odds on a picker wheel, with worked examples: the weight-to-percentage formula, ticket raffles, weighted dice and what 100 spins looks like.">
+  <meta name="twitter:image" content="https://yesnowheel.xyz/og-image.png">
+<meta name="theme-color" content="#7a4dff">
+<link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-grotesque-latin.woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="blog.css">
+  <!-- Structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Weighted Probability on a Wheel, Explained With Numbers",
+      "description": "How weights change the odds on a picker wheel, with worked examples: the weight-to-percentage formula, ticket raffles, weighted dice and what 100 spins looks like.",
+      "url": "https://yesnowheel.xyz/post-weighted-probability-wheel.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yesnowheel.xyz/post-weighted-probability-wheel.html"
+      },
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "author": {
+        "@type": "Person",
+        "name": "Kent B. Williams",
+        "url": "https://yesnowheel.xyz/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "YesNoWheel",
+        "url": "https://yesnowheel.xyz/"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "YesNoWheel",
+          "item": "https://yesnowheel.xyz/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://yesnowheel.xyz/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Weighted Probability on a Wheel, Explained With Numbers",
+          "item": "https://yesnowheel.xyz/post-weighted-probability-wheel.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script data-goatcounter="https://yesno.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#7a4dff"/><path d="M32 32V2a30 30 0 0 1 30 30z" fill="#47d6a4"/><path d="M32 32H2A30 30 0 0 1 32 2z" fill="#ffc82e"/><path d="M32 32l21 21A30 30 0 0 1 32 62z" fill="#ff6a55"/><circle cx="32" cy="32" r="30" fill="none" stroke="#1d1633" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#fff" stroke="#1d1633" stroke-width="3"/></svg><span>YesNoWheel</span></a>
+<nav class="topnav" aria-label="Main"><a class="nav-btn" href="./" data-i18n="navWheel">Wheel</a><a class="nav-btn" href="tools.html" data-i18n="navTools">Tools</a><a class="nav-btn share" href="blog.html" data-i18n="navBlog">Blog</a></nav></header>
+<main class="blog article"><p class="crumb"><a href="blog.html" data-i18n="footBlog">Blog</a> / Weighted Probability on a Wheel, Explained With Numbers</p>
+<div class="hero-art" style="--c:#ffc82e"><span>🎚️</span></div>
+<h1>Weighted Probability on a Wheel, Explained With Numbers</h1><p class="meta">Last updated: December 13, 2026</p>
+<p class="byline">By <a href="about.html#who-runs-this-site">Kent B. Williams</a></p><p class="lead">A weight is a share, not a percentage and not a count. That single idea explains every weighted wheel, and it is the reason a weight of 2 does not double a chance to 200 per cent or halve the rest of the list. Here is the arithmetic, three worked examples and the mistakes worth avoiding.</p>
+
+<div class="trybox"><b>Try it</b><p><a href="custom-picker-wheel.html">Open the custom wheel</a>, add entries, and set a weight on each. The slices resize as the weights change, so you can see the odds before you spin.</p></div>
+<h2>The one formula</h2>
+<p>Every weighted draw uses the same line of arithmetic:</p>
+<p><b>chance of an entry = its weight ÷ the total of all weights</b></p>
+<p>The total changes whenever you add an entry or change a weight, which is why weights are easier to reason about as a group than one at a time. A wheel of ten equal entries has a total of 10, so each entry wins 1 in 10, 10 per cent. Raise one entry to weight 3 and the total becomes 12; that entry now wins 3 in 12, 25 per cent, and the other nine fall to about 8.3 per cent each. Nobody's label changed, but everybody's odds did.</p>
+<p>In this wheel, a weight can run from 0 to 999 in steps of 0.5, and 0 keeps an entry in the list while removing it from the draw.</p>
+
+<h2>Worked example: a ticket raffle</h2>
+<p>A school raffle sells tickets in strips. One family holds six, another holds six, two more hold one each.</p>
+<table>
+<thead><tr><th>Entry</th><th>Weight</th><th>Share of 14</th><th>Chance</th></tr></thead>
+<tbody>
+<tr><td>Ada</td><td>6</td><td>6/14</td><td>42.9%</td></tr>
+<tr><td>Ben</td><td>6</td><td>6/14</td><td>42.9%</td></tr>
+<tr><td>Cara</td><td>1</td><td>1/14</td><td>7.1%</td></tr>
+<tr><td>Di</td><td>1</td><td>1/14</td><td>7.1%</td></tr>
+</tbody>
+</table>
+<p>Four names on the wheel, but the wheel is not split four ways. Ada and Ben hold 86 per cent of the chances between them, because they hold 12 of the 14 tickets. This is a fair draw for a raffle and an unfair one for a committee, and the only difference is whether ticket counts were the agreed unit.</p>
+<p>If the rules say one prize per household, turn on elimination mode as well. Weights decide who is likely to win; elimination decides whether a winner can win again.</p>
+
+<h2>Worked example: a die with a lucky six</h2>
+<p>Numbers 1 to 6 at weight 1 each give a total of 6, the ordinary die. Put a weight of 2 on the six and the total becomes 7.</p>
+<table>
+<thead><tr><th>Face</th><th>Weight</th><th>Chance</th><th>Expected wins in 100 spins</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>2</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>3</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>4</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>5</td><td>1</td><td>14.3%</td><td>about 14</td></tr>
+<tr><td>6</td><td>2</td><td>28.6%</td><td>about 29</td></tr>
+</tbody>
+</table>
+<p>The six went from 16.7 to 28.6 per cent, which is a bigger jump than most people expect from doubling one weight, and the other five faces each lost about 2.4 points to pay for it. Every weighted list works like this: the gain comes out of everyone else's share.</p>
+
+<h2>Worked example: a household food wheel</h2>
+<p>Four dinners weighted 3, 2, 2 and 1 make a total of 8. The shares are 37.5, 25, 25 and 12.5 per cent. The dish at weight 3 does not win three times in four; it wins about three times in eight. That is still a useful nudge for "use up the vegetables before Friday", and it is nowhere near a guarantee.</p>
+
+<h2>What weights do not do</h2>
+<ul>
+<li><b>They do not spread results evenly.</b> An entry at 42.9 per cent can lose five spins in a row. Short runs cluster; that is what random means.</li>
+<li><b>They do not remember.</b> After a win, the next spin starts from the same shares, unless elimination mode is on.</li>
+<li><b>They do not stack across entries with the same name.</b> Two lines for the same person are two slices, so the name appears twice as often. That may be what you want, but it is worth knowing.</li>
+<li><b>They do not hide.</b> The slices on this wheel are drawn in proportion, so a weighted wheel looks different from an even one. The honest version of a biased draw is a visible one.</li>
+</ul>
+
+<h2>When a weight is fair, and when it is not</h2>
+<p>A weight is fair when it represents a concrete quantity that the participants accept: tickets bought, shifts worked, points scored, stock on the shelf, food that needs eating. It is unfair when it represents a preference nobody was told about. The test is one sentence: could you say the reason out loud before the draw without anyone objecting? If yes, weight it. If no, leave every weight at 1 and have the conversation instead.</p>
+<p>The other rule is timing. Weights set before the draw are odds; weights changed after the result are a decision in disguise. Keep the weights fixed for the whole round, and write them down if a prize is involved.</p>
+
+<h2>Five mistakes to avoid</h2>
+<ol>
+<li><b>Reading a weight as a percentage.</b> Weight 3 of a total of 14 is 21 per cent, not 3 per cent and not 30 per cent.</li>
+<li><b>Forgetting the total.</b> Adding one entry changes everyone's share, so recheck the arithmetic after any edit.</li>
+<li><b>Near-duplicates.</b> &quot;Pizza&quot; and &quot;pizza&quot; on two lines split one preference into two slices, which quietly doubles its chance.</li>
+<li><b>Weight 0 by accident.</b> A zero removes an entry from the draw while leaving it visible in the list, which looks like a bug and is actually a feature.</li>
+<li><b>Re-spinning to check.</b> A second spin is a new draw with the same odds. It does not confirm the first one.</li>
+</ol>
+
+<h2>Setting weights in this wheel</h2>
+<p>In the list view, each row has a weight box. In the text view, start a line with the number and a comma: <code>6, Ada</code> sets Ada's weight to six, and a plain <code>Cara</code> stays at 1. Export the list as CSV or JSON if the weights need to be checked by someone else, and export the spin history if the draw has a prize attached.</p>
+<p>If you would rather not do the arithmetic at all, leave every entry at weight 1. An even wheel is the right answer for most decisions, and the weight control is there for the cases where a quantity genuinely differs.</p>
+
+<div class="cta"><b>See the odds change</b><p>Add a few entries, set the weights, and watch the slices resize before you spin.</p><a class="btn primary big" href="custom-picker-wheel.html">Open the custom wheel</a></div>
+<p class="next">Next: <a href="post-fair-random-selection-methods.html">Fair Random Selection: Four Methods and When Each One Is Fair</a></p>
+
+<section class="related"><h2>Related posts</h2><p>These three cover the rules around a weighted draw: running a raffle the room can verify, keeping a shortlist decidable, and splitting chores without a weekly argument.</p><ul>
+<li><a href="post-fair-raffle-name-picker.html">a prize draw with a written record</a></li>
+<li><a href="post-build-a-better-shortlist.html">a shortlist the wheel can decide</a></li>
+<li><a href="post-random-generator-uses.html">six concrete uses for random pickers</a></li>
+</ul></section>
+<aside class="ad-slot" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+  <div class="ad-slot-box" data-ad-slot="below-article"><!-- Ad unit goes here. Height is reserved in style.css, so a late ad cannot move the text. --></div>
+</aside>
+</main>
+<footer class="sitefoot"><div class="cols">
+<div><b>YesNoWheel</b>&copy; 2026</div>
+<div><b data-i18n="footExplore">Explore</b><a href="tools.html" data-i18n="footTools">Tools</a><a href="blog.html" data-i18n="footBlog">Blog</a><a href="resources.html" data-i18n="footResources">Resources</a><a href="about.html" data-i18n="footAbout">About</a></div>
+<div><b data-i18n="footHelp">Help</b><a href="contact.html" data-i18n="footFeedback">Feedback &amp; Contact</a></div>
+<div><b data-i18n="footLegal">Legal</b><a href="privacy.html" data-i18n="footPrivacy">Privacy Policy</a><a href="terms.html" data-i18n="footTerms">Terms and Conditions</a><a href="cookies.html" data-i18n="footCookies">Cookie Policy</a></div>
+</div>
+<p class="foot-analytics"><b data-i18n="footAnalytics">Analytics</b> <span data-i18n="footAnalyticsNote">Google Analytics and GoatCounter measure aggregate pageviews.</span></p>
+</footer>
+<script src="i18n-chrome.js?v=20261201" defer></script>
+<script src="site-i18n.js?v=20261202" defer></script>
+</body></html>

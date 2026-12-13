@@ -301,6 +301,11 @@ gtag('set','ads_data_redaction',true);
     </aside>
   </main>
 
+<aside class="ad-slot" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+  <div class="ad-slot-box" data-ad-slot="below-wheel"><!-- Ad unit goes here. Height is reserved in style.css, so a late ad cannot move the wheel or the SPIN button. --></div>
+</aside>
+
 <div class="guide" lang="en">
     <section><h2>A wheel for a list you write yourself</h2>
     <p>The custom picker is the general-purpose version of this site: the other wheels arrive with a known set of entries, and this one arrives empty so you can supply the set. Names, chores, raffle tickets, films, tasks, prizes, anything that can be written on one line can go on a slice.</p>
@@ -353,6 +358,37 @@ gtag('set','ads_data_redaction',true);
     <li><b>A task order</b> for the jobs nobody wants to start first.</li>
     </ul></section>
     <hr>
+    <section><h2>Weighted probability, explained with the numbers on screen</h2>
+<p>Every weight on this page is a share of one total. Add up every entry's weight and that sum is the denominator; each entry's own weight is its numerator. Nothing else changes the odds: not slice colour, not list order, not the length of the spin.</p>
+<p>Weights of 4, 3, 2 and 1 make a total of 10, so those entries win 40, 30, 20 and 10 per cent of the time. Weights of 1, 1 and 1 make a total of 3, which is the ordinary equal draw at about 33 per cent each. A single entry at weight 0 is left out of the total entirely, which is why it never wins.</p>
+<h3>Checking a weighted list before a draw</h3>
+<ul>
+<li><b>Add the weights.</b> If the total is 20 and one entry is 10, that entry is half the wheel, whether or not it looks like it on a phone screen.</li>
+<li><b>Look for near-duplicates.</b> Two lines for the same person split one chance across two slices, which quietly doubles it. Use Hide all matching or merge the lines.</li>
+<li><b>Write the total down.</b> &quot;28 tickets sold, 4 held by one family&quot; is a sentence a room can check. &quot;Some weights&quot; is not.</li>
+<li><b>Keep the weights for the whole draw.</b> Changing a weight between prizes changes the game mid-round.</li>
+</ul>
+<h3>What weighted draws cannot promise</h3>
+<p>They cannot promise an even spread over a short run. An entry at 40 per cent can lose four spins in a row, and that is not evidence of a fault. They also cannot substitute for rules: if the promotion says one prize per household, that rule belongs in elimination mode, not in the weights. The full walkthrough is in <a href="post-weighted-probability-wheel.html">weighted probability on a wheel</a>.</p></section>
+    <hr>
+    <section><h2>Fair selection: with and without replacement</h2>
+<p>The three modes on this page answer three different questions, and most unfair draws are really the wrong mode for the question asked.</p>
+<h3>Normal mode: every draw stands alone</h3>
+<p>Each spin chooses from the full list, so the chance of any entry stays the same and repeats are possible. Use it when everyone stays in play: raffles where tickets remain after a win, roll-call, a who-answers-next draw, and any spin where a repeat is simply a coincidence.</p>
+<h3>Elimination mode: winners leave</h3>
+<p>Each confirmed winner is removed, so the pool shrinks with every draw. With ten entries, the first spin is 1 in 10, the second 1 in 9, and a full run gives every entry exactly once. Use it for seating, presentation order, team allocation, prize rounds where one prize per person is the rule, and chores that must reach everyone before anyone repeats.</p>
+<h3>Accumulation mode: it counts, it does not predict</h3>
+<p>The third mode keeps every slice in play and counts wins, which is how you show a group that a run of one entry is normal. It is a record, not a forecast: the leaderboard says what happened, not what is due next.</p>
+<h3>A short checklist for a fair draw</h3>
+<ol>
+<li>One entry per person, ticket or item, unless the rules say otherwise.</li>
+<li>Read the list for duplicates and spelling before the first spin.</li>
+<li>Say the mode out loud: repeats allowed, or winners leave.</li>
+<li>Spin once per outcome, in front of the people it affects.</li>
+<li>Export the history if the draw has a prize or a rule attached.</li>
+</ol>
+<p>Longer versions are in <a href="post-fair-random-selection-methods.html">fair random selection methods</a> and <a href="post-classroom-team-decision-frameworks.html">classroom and team decision frameworks</a>.</p></section>
+    <hr>
     <section><h2>Related wheels and guides</h2>
     <ul>
     <li><a href="post-fair-raffle-name-picker.html">Running a raffle the room can verify</a> covers the record-keeping that a weighted draw needs.</li>
@@ -360,7 +396,8 @@ gtag('set','ads_data_redaction',true);
     <li><a href="random-name-picker.html">The name wheel</a> is the simpler option when every entry has the same chance.</li>
     <li><a href="post-split-chores-with-a-wheel.html">Splitting chores with a wheel</a> applies this page's list to a household rota.</li>
     <li><a href="random-number-generator.html">The number wheel</a> handles a draw where the result is a quantity rather than a name.</li>
-  </ul></section>
+    <li><a href="post-weighted-probability-wheel.html">Weighted probability with worked numbers</a> shows how the weights on this page turn into chances.</li>
+    </ul></section>
     <hr>
     <section><h2>Questions people ask</h2><details><summary>How many entries can one wheel hold?</summary><p>Five hundred. Past a few dozen slices the labels get cramped, so a shorter list is easier to read from across a room.</p></details><details><summary>Why did my entries disappear?</summary><p>The page keeps entries in this browser on this device. Clearing site data, using a private window or switching browsers starts you with an empty wheel, so export a CSV of anything you want to keep.</p></details><details><summary>Can a slice show a picture instead of text?</summary><p>Yes. Each entry has an image control that accepts a pasted address or an uploaded file, and the picture is drawn inside that slice.</p></details><details><summary>What does a weight of 0 do?</summary><p>It keeps the entry in the list but takes it off the wheel. That is useful for a name or prize you want to leave out of this round without deleting it.</p></details><details><summary>Do entries keep their color when I paste a new list?</summary><p>Yes, when the text matches. The wheel pairs a pasted line with an existing entry of the same name and reuses its color, weight and picture. A new name arrives with the default styling.</p></details><details><summary>Can I put the wheel on my own website?</summary><p>Yes. Settings has an embed code, an iframe pointed at this page with your list in the address. Paste it into a page that allows iframes and the wheel runs there.</p></details></section></div>
 
