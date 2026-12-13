@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- Consent Mode v2: denied by default in the EEA, the UK and Switzerland, granted
-     elsewhere. Google's consent message, delivered by the AdSense tag below, shows
+     elsewhere. Google's consent message shows
      the choice and updates these signals. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
@@ -11,24 +11,9 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
 gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
 gtag('set','ads_data_redaction',true);
 </script>
-<!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
+<!-- AdSense: verification meta only. This page has no publisher content,
+     so no ad code loads here. -->
 <meta name="google-adsense-account" content="ca-pub-5783852883880667">
-<script>
-  (function () {
-    /* AdSense. Inside the iframe embed no ad tag is loaded at all: AdSense does
-       not permit ad code or ad requests in frames. */
-    if (/[#&?]embed=1/.test(location.href)) {
-      window.adsbygoogle = window.adsbygoogle || [];
-      window.adsbygoogle.pauseAdRequests = 1;
-      return;
-    }
-    var s = document.createElement('script');
-    s.async = true;
-    s.crossOrigin = 'anonymous';
-    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5783852883880667';
-    document.head.appendChild(s);
-  })();
-</script>
 <!-- Analytics (gtag.js) is loaded after first paint by tags.js. -->
 <script src="tags.js" defer></script>
 
@@ -91,10 +76,6 @@ gtag('set','ads_data_redaction',true);
 </section>
 <h2>Get in touch</h2>
 <p>Questions, bug reports and corrections are welcome: <a href="mailto:YesNoWheel@outlook.com" data-goatcounter-click="contact-email" data-goatcounter-title="Contact by email">YesNoWheel@outlook.com</a>, or use the <a href="contact.html">contact page</a>.</p>
-<aside class="ad-slot" aria-label="Advertisement">
-  <span class="ad-slot-label">Advertisement</span>
-  <div class="ad-slot-box" data-ad-slot="below-article"><!-- Ad unit goes here. Height is reserved in style.css, so a late ad cannot move the text. --></div>
-</aside>
 </main>
 <footer class="sitefoot"><div class="cols">
 <div><b>YesNoWheel</b>&copy; 2026</div>
