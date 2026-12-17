@@ -265,14 +265,17 @@ body { font-size: 1.02rem; }
 body.present .stage, body.embed .stage { border: 0; box-shadow: none; background: transparent; padding: 0; color: var(--stage-text); }
 
 /* ---------- Ad slots ----------
-   Space is reserved here, before any ad request is made, so a slow or empty
-   ad cannot push the wheel, the SPIN button or the text below it. The mobile
-   box is a 300x250 rectangle; at desktop widths it shrinks to a 728x90 strip. */
-.ad-slot { display: block; max-width: 970px; margin: 20px auto 0; padding: 0 clamp(12px, 3vw, 28px); text-align: center; contain: layout; }
-.ad-slot-label { display: block; margin: 0 0 4px; font-size: .68rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.ad-slot-box { display: block; width: 100%; max-width: 336px; min-height: 280px; margin: 0 auto; border: 2px dashed rgba(29, 22, 51, .22); border-radius: 14px; background: var(--bg); }
-@media (min-width: 900px) { .ad-slot-box { max-width: 728px; min-height: 90px; } }
+   The label stays above a centred 300x250 ad box. No border is drawn, so no
+   empty wireframe shows while the ad loads. The slot keeps 24px clear above
+   and below, clear of the wheel controls above and the heading below. */
+.ad-slot { display: block; width: 100%; max-width: 100%; margin: 24px auto; padding: 0 8px; text-align: center; contain: layout; }
+.ad-slot-label { display: block; margin: 0 0 6px; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ad-slot-box { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 300px; min-height: 250px; margin: 0 auto; }
 body.present .ad-slot, body.embed .ad-slot { display: none !important; }
+/* The ad slot owns its 24px gap, so do not add the layout's bottom padding or
+   the guide's first-section top margin on top of it. */
+.layout:has(+ .ad-slot) { padding-bottom: 0; }
+.ad-slot ~ .guide > :first-child { margin-top: 0; }
 
 /* ---------- Guide, FAQ, footer ---------- */
 .guide { max-width: 980px; margin: 0 auto; padding: 0 clamp(12px, 3vw, 28px) 20px; }
@@ -299,7 +302,6 @@ body.present .ad-slot, body.embed .ad-slot { display: none !important; }
 .guide details[open] summary::after { content: "\2212"; }
 .guide details[open] summary { background: var(--sun); color: var(--ink); border-bottom: var(--bw) solid var(--border); margin-bottom: 10px; border-radius: 11px 11px 0 0; }
 .guide details p { padding: 0 16px; margin: 0 0 12px; }
-.ad-slot { max-width: 980px; margin: 8px auto 0; min-height: 90px; border: 3px dashed var(--border); border-radius: 14px; display: grid; place-items: center; font-size: .9rem; color: var(--muted); }
 .sitefoot { margin-top: 56px; background: var(--ink); color: #fff4dc; border-top: 3px solid var(--ink); }
 .sitefoot .cols { max-width: 980px; margin: 0 auto; padding: 34px clamp(12px, 3vw, 28px); display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 24px; }
 .sitefoot b { display: block; margin-bottom: 6px; color: var(--sun); }
