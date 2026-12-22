@@ -264,19 +264,6 @@ body { font-size: 1.02rem; }
 .toast { background: var(--ink); }
 body.present .stage, body.embed .stage { border: 0; box-shadow: none; background: transparent; padding: 0; color: var(--stage-text); }
 
-/* ---------- Ad slots ----------
-   The label stays above a centred 300x250 ad box. No border is drawn, so no
-   empty wireframe shows while the ad loads. The slot keeps 24px clear above
-   and below, clear of the wheel controls above and the heading below. */
-.ad-slot { display: block; width: 100%; max-width: 100%; margin: 24px auto; padding: 0 8px; text-align: center; contain: layout; }
-.ad-slot-label { display: block; margin: 0 0 6px; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-.ad-slot-box { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 300px; min-height: 250px; margin: 0 auto; }
-body.present .ad-slot, body.embed .ad-slot { display: none !important; }
-/* The ad slot owns its 24px gap, so do not add the layout's bottom padding or
-   the guide's first-section top margin on top of it. */
-.layout:has(+ .ad-slot) { padding-bottom: 0; }
-.ad-slot ~ .guide > :first-child { margin-top: 0; }
-
 /* ---------- Guide, FAQ, footer ---------- */
 .guide { max-width: 980px; margin: 0 auto; padding: 0 clamp(12px, 3vw, 28px) 20px; }
 .guide h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); line-height: 1.2; font-weight: 800; letter-spacing: -.01em; margin: 0 0 12px; }
@@ -310,7 +297,7 @@ body.present .ad-slot, body.embed .ad-slot { display: none !important; }
 .sitefoot .foot-analytics { max-width: 980px; margin: -8px auto 0; padding: 0 clamp(12px, 3vw, 28px) 26px; font-size: .82rem; line-height: 1.4; }
 .sitefoot .foot-analytics b { display: inline; margin: 0; margin-inline-end: 4px; color: var(--sun); }
 .sitefoot .foot-analytics span { opacity: .8; }
-body.present .guide, body.present .sitefoot, body.present .ad-slot, body.embed .guide, body.embed .sitefoot, body.embed .ad-slot { display: none !important; }
+body.present .guide, body.present .sitefoot, body.embed .guide, body.embed .sitefoot { display: none !important; }
 @media (max-width: 760px) { .sitefoot .cols { grid-template-columns: 1fr 1fr; } }
 
 /* ---------- Header: nav bar + banner ---------- */
@@ -350,7 +337,7 @@ body.present .fab-col, body.embed .fab-col { display: none; }
 
 /* ---------- Print: the wheel on paper, without page chrome ---------- */
 @media print {
-  .topbar, .banner, .panel, .fab-col, .guide, .sitefoot, .ad-slot, .hint, .tally,
+  .topbar, .banner, .panel, .fab-col, .guide, .sitefoot, .hint, .tally,
   #spinBtn, #exitPresent, #resultModal, #confetti, .toast, #drawer, #scrim { display: none !important; }
   body { background: #fff; }
   .layout { display: block; padding: 0; }
