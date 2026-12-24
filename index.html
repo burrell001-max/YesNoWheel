@@ -1,17 +1,9 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="light">
 <head>
+<script src="/gfc-consent.js"></script>
 <meta charset="utf-8">
-  <!-- Consent Mode v2: denied by default in the EEA, the UK and Switzerland, granted
-     elsewhere. Google's consent message, delivered by the AdSense tag below, shows
-     the choice and updates these signals. -->
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
-gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
-gtag('set','ads_data_redaction',true);
-</script>
-<!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
+  <!-- AdSense: loaded by the guarded snippet below; no ad tag inside an iframe embed. -->
 <meta name="google-adsense-account" content="ca-pub-5783852883880667">
 <meta name="google-site-verification" content="FThmznWO841RBkqYAMKJcrm9GCv-F_5fne18EBpfIq8" />
 <script>
@@ -34,8 +26,8 @@ gtag('set','ads_data_redaction',true);
 <script src="tags.js" defer></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>YesNoWheel: Free Yes or No Decision Wheel</title>
-  <meta name="description" content="Spin a free yes or no wheel, or build a custom picker with your own names, weights and pictures. No account needed, works on any phone.">
+  <title>Yes No Wheel – Free Online Decision Wheel With Custom Picker</title>
+  <meta name="description" content="A free online decision tool with a custom picker anyone can use directly in their browser.">
   <meta name="keywords" content="yes or no wheel, yes no wheel, yes or no generator, yes no generator, random yes or no, yes no picker wheel, yes or no spinner, yes no maybe wheel, yes or no, random decision wheel, spin the wheel, custom picker wheel, random name picker, decision maker, wheel of names, raffle wheel">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#7a4dff">
@@ -43,27 +35,27 @@ gtag('set','ads_data_redaction',true);
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="YesNoWheel">
-  <meta property="og:title" content="YesNoWheel: Free Yes or No Decision Wheel">
-  <meta property="og:description" content="Spin a free yes or no wheel, or build a custom picker with your own names, weights and pictures. No account needed, works on any phone.">
+  <meta property="og:title" content="Yes No Wheel – Free Online Decision Wheel With Custom Picker">
+  <meta property="og:description" content="A free online decision tool with a custom picker anyone can use directly in their browser.">
   <meta property="og:url" content="https://yesnowheel.xyz/">
   <meta property="og:image" content="https://yesnowheel.xyz/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="YesNoWheel — the free Yes or No decision wheel">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="YesNoWheel: Free Yes or No Decision Wheel">
-  <meta name="twitter:description" content="Spin a free yes or no wheel, or build a custom picker with your own names, weights and pictures. No account needed, works on any phone.">
+  <meta name="twitter:title" content="Yes No Wheel – Free Online Decision Wheel With Custom Picker">
+  <meta name="twitter:description" content="A free online decision tool with a custom picker anyone can use directly in their browser.">
   <meta name="twitter:image" content="https://yesnowheel.xyz/og-image.png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "YesNoWheel",
-    "url": "https://yesnowheel.xyz/",
-    "description": "Free Yes or No wheel and random yes or no generator (yes no picker wheel, yes or no spinner, yes no maybe wheel), plus a custom random picker wheel with weights, images, elimination and accumulation modes. No sign-up, works offline, 10 languages.",
+    "name": "Yes No Wheel",
+    "url": "https://yesnowheel.xyz",
+    "description": "A free online decision tool with a custom picker anyone can use directly in their browser.",
     "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
+    "operatingSystem": "Any (web browser)",
     "browserRequirements": "Requires JavaScript and HTML5 canvas",
     "inLanguage": ["en", "es", "fr", "de", "pt", "it", "ja", "ko", "zh", "ar"],
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -81,8 +73,8 @@ gtag('set','ads_data_redaction',true);
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "YesNoWheel",
-      "url": "https://yesnowheel.xyz/",
+      "name": "Yes No Wheel",
+      "url": "https://yesnowheel.xyz",
       "inLanguage": "en"
     }
   ]
@@ -94,6 +86,7 @@ gtag('set','ads_data_redaction',true);
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script data-goatcounter="https://yesno.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script src="nav.js?v=20261222" defer></script>
 </head>
 <body>
 <header class="topbar">
@@ -126,6 +119,7 @@ gtag('set','ads_data_redaction',true);
 
   <main class="layout">
     <section class="stage" id="wheelArea">
+      <p id="stageIntro" class="stage-intro" data-i18n="introLine">Free online decision wheel with a custom picker you can use right in your browser—spin for a quick yes/no or enter your own choices.</p>
       <h1 id="stageTitle" class="stage-title">Yes or No Wheel</h1>
       <p id="stageDesc" class="stage-desc" hidden></p>
       <div class="fab-col top">
@@ -431,8 +425,8 @@ gtag('set','ads_data_redaction',true);
     <p style="padding:24px;text-align:center">YesNoWheel is a free Yes or No wheel: ask a question, spin, and get an answer. Please enable JavaScript to spin the wheel.</p>
   </noscript>
 
-  <script src="i18n.js?v=20261202" defer></script>
-  <script src="i18n-chrome.js?v=20261201" defer></script>
+  <script src="i18n.js?v=20261219" defer></script>
+  <script src="i18n-chrome.js?v=20261219" defer></script>
   <script src="app.js?v=20261202" defer></script>
   <script>
     document.getElementById('btnShare').addEventListener('click', function () {

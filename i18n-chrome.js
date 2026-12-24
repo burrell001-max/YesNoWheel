@@ -9,6 +9,7 @@ I18NC.LANGS = [
 I18NC.chrome = {
   en: {
     bannerTitle: 'Yes or No Wheel', bannerTag: 'Spin it, trust it, move on.',
+    introLine: 'Free online decision wheel with a custom picker you can use right in your browser—spin for a quick yes/no or enter your own choices.',
     navTools: 'Tools', navBlog: 'Blog',
     navWheel: 'Wheel',
     fabEdit: 'Edit entries', fabResults: 'Results', fabSound: 'Sound', fabFull: 'Full screen',
@@ -21,6 +22,7 @@ I18NC.chrome = {
   },
   es: {
     bannerTitle: 'Ruleta Sí o No', bannerTag: 'Gírala, confía y sigue adelante.',
+    introLine: 'Ruleta de decisión gratuita en línea con un selector personalizado que puedes usar directamente en tu navegador: gira para un sí o no rápido o escribe tus propias opciones.',
     navTools: 'Herramientas', navBlog: 'Blog',
     navWheel: 'Ruleta',
     fabEdit: 'Editar opciones', fabResults: 'Resultados', fabSound: 'Sonido', fabFull: 'Pantalla completa',
@@ -33,6 +35,7 @@ I18NC.chrome = {
   },
   fr: {
     bannerTitle: 'Roue Oui ou Non', bannerTag: 'Tournez, faites confiance, avancez.',
+    introLine: 'Roue de décision gratuite en ligne avec un sélecteur personnalisé utilisable directement dans votre navigateur : tournez pour un oui ou non rapide ou saisissez vos propres choix.',
     navTools: 'Outils', navBlog: 'Blog',
     navWheel: 'Roue',
     fabEdit: 'Modifier les options', fabResults: 'Résultats', fabSound: 'Son', fabFull: 'Plein écran',
@@ -45,6 +48,7 @@ I18NC.chrome = {
   },
   de: {
     bannerTitle: 'Ja oder Nein Rad', bannerTag: 'Drehen, vertrauen, weitermachen.',
+    introLine: 'Kostenloses Online-Entscheidungsrad mit eigenem Auswahlrad, das du direkt im Browser nutzen kannst – drehe für ein schnelles Ja/Nein oder gib eigene Optionen ein.',
     navTools: 'Tools', navBlog: 'Blog',
     navWheel: 'Rad',
     fabEdit: 'Einträge bearbeiten', fabResults: 'Ergebnisse', fabSound: 'Ton', fabFull: 'Vollbild',
@@ -57,6 +61,7 @@ I18NC.chrome = {
   },
   pt: {
     bannerTitle: 'Roleta Sim ou Não', bannerTag: 'Gire, confie, siga em frente.',
+    introLine: 'Roleta de decisão gratuita online com um seletor personalizado que você pode usar direto no navegador: gire para um sim ou não rápido ou digite suas próprias opções.',
     navTools: 'Ferramentas', navBlog: 'Blog',
     navWheel: 'Roleta',
     fabEdit: 'Editar opções', fabResults: 'Resultados', fabSound: 'Som', fabFull: 'Tela cheia',
@@ -69,6 +74,7 @@ I18NC.chrome = {
   },
   it: {
     bannerTitle: 'Ruota Sì o No', bannerTag: 'Gira, fidati, vai avanti.',
+    introLine: 'Ruota decisionale gratuita online con un selettore personalizzato che puoi usare direttamente nel browser: gira per un sì o no rapido o inserisci le tue opzioni.',
     navTools: 'Strumenti', navBlog: 'Blog',
     navWheel: 'Ruota',
     fabEdit: 'Modifica voci', fabResults: 'Risultati', fabSound: 'Audio', fabFull: 'Schermo intero',
@@ -81,6 +87,7 @@ I18NC.chrome = {
   },
   ja: {
     bannerTitle: 'イエス・ノールーレット', bannerTag: '回して、信じて、次へ進もう。',
+    introLine: 'ブラウザですぐ使えるカスタムピッカー付きの無料オンライン決定ルーレット。すばやく「はい／いいえ」を回すか、自分の選択肢を入力できます。',
     navTools: 'ツール', navBlog: 'ブログ',
     navWheel: 'ルーレット',
     fabEdit: '項目を編集', fabResults: '結果', fabSound: 'サウンド', fabFull: '全画面',
@@ -93,6 +100,7 @@ I18NC.chrome = {
   },
   ko: {
     bannerTitle: '예스 노 룰렛', bannerTag: '돌리고, 믿고, 다음으로.',
+    introLine: '브라우저에서 바로 쓰는 맞춤 선택기와 함께하는 무료 온라인 결정 룰렛입니다. 빠르게 예/아니오를 돌리거나 직접 선택지를 입력하세요.',
     navTools: '도구', navBlog: '블로그',
     navWheel: '룰렛',
     fabEdit: '항목 편집', fabResults: '결과', fabSound: '소리', fabFull: '전체 화면',
@@ -105,6 +113,7 @@ I18NC.chrome = {
   },
   zh: {
     bannerTitle: '是/否转盘', bannerTag: '转一下，相信它，继续前进。',
+    introLine: '免费在线决策转盘，自带自定义选择器，直接在浏览器中使用——快速旋转决定“是/否”，或输入你自己的选项。',
     navTools: '工具', navBlog: '博客',
     navWheel: '转盘',
     fabEdit: '编辑选项', fabResults: '结果', fabSound: '声音', fabFull: '全屏',
@@ -117,6 +126,7 @@ I18NC.chrome = {
   },
   ar: {
     bannerTitle: 'عجلة نعم أو لا', bannerTag: 'أدِرها، ثِق بها، ثم تابع.',
+    introLine: 'عجلة قرار مجانية عبر الإنترنت مع منتقٍ مخصص يمكن لأي شخص استخدامه مباشرة في المتصفح: أدرها للحصول على نعم أو لا سريعة أو أدخل خياراتك الخاصة.',
     navTools: 'الأدوات', navBlog: 'المدونة',
     navWheel: 'العجلة',
     fabEdit: 'تعديل الخيارات', fabResults: 'النتائج', fabSound: 'الصوت', fabFull: 'ملء الشاشة',

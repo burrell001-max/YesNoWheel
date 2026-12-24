@@ -1,16 +1,8 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="light">
 <head>
+<script src="/gfc-consent.js"></script>
 <meta charset="utf-8">
-<!-- Consent Mode v2: denied by default in the EEA, the UK and Switzerland, granted
-     elsewhere. Google's consent message shows
-     the choice and updates these signals. -->
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],wait_for_update:500});
-gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
-gtag('set','ads_data_redaction',true);
-</script>
 <!-- AdSense: verification meta only. This page has no publisher content,
      so no ad code loads here. -->
 <meta name="google-adsense-account" content="ca-pub-5783852883880667">
@@ -42,25 +34,26 @@ gtag('set','ads_data_redaction',true);
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <script data-goatcounter="https://yesno.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+<script src="nav.js?v=20261222" defer></script>
 </head>
 <body>
 <header class="topbar"><a class="brand" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#7a4dff"/><path d="M32 32V2a30 30 0 0 1 30 30z" fill="#47d6a4"/><path d="M32 32H2A30 30 0 0 1 32 2z" fill="#ffc82e"/><path d="M32 32l21 21A30 30 0 0 1 32 62z" fill="#ff6a55"/><circle cx="32" cy="32" r="30" fill="none" stroke="#1d1633" stroke-width="4"/><circle cx="32" cy="32" r="7" fill="#fff" stroke="#1d1633" stroke-width="3"/></svg><span>YesNoWheel</span></a>
 <nav class="topnav" aria-label="Main"><a class="nav-btn" href="./" data-i18n="navWheel">Wheel</a><a class="nav-btn" href="tools.html" data-i18n="navTools">Tools</a><a class="nav-btn share" href="blog.html" data-i18n="navBlog">Blog</a></nav></header>
 <main class="blog article">
 <h1>Cookie Policy</h1>
-<p class="meta">Last updated: December 1, 2026</p>
+<p class="meta">Last updated: December 24, 2026</p>
 <p class="lead">This page explains how YesNoWheel uses cookies and similar technologies, and how you can control them.</p>
 <h2>What cookies and local storage are</h2>
 <p>Cookies are small text files a website stores on your device. Local storage is a similar browser feature that lets a site remember information on your device without sending it back with every request.</p>
 <h2>What the site uses</h2>
 <ul>
-<li><b>Essential storage (always on):</b> your wheel entries, pictures, settings, language, theme and your cookie choice are saved in local storage so they are there next time. This stays on your device and needs no consent.</li>
-<li><b>Analytics:</b> Google Analytics 4 (measurement IDs <code>G-P04LW13SBM</code> and <code>G-ZVMKERXEYC</code>) counts visits and shows which pages are used, and sets cookies such as <code>_ga</code> and <code>_ga_*</code> unless consent denies them, which is the default in the EEA, the UK and Switzerland until Google's message is answered. GoatCounter (yesno.goatcounter.com) records aggregate pageviews and sets no cookies and no advertising profile.</li>
-<li><b>Advertising:</b> Google AdSense and its partners use cookies to serve, limit and measure ads, and to personalise them where consent allows. In the EEA, the UK and Switzerland that consent comes from Google's message; elsewhere ads are served by default and personalisation can be turned off at <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
+<li><b>Essential storage (always on):</b> your wheel entries, pictures, settings, language and theme are saved in local storage so they are there next time. This stays on your device and needs no consent.</li>
+<li><b>Analytics:</b> Google Analytics 4 (measurement IDs <code>G-P04LW13SBM</code> and <code>G-ZVMKERXEYC</code>) counts visits and shows which pages are used, and sets cookies such as <code>_ga</code> and <code>_ga_*</code> unless consent denies them. GoatCounter (yesno.goatcounter.com) records aggregate pageviews and sets no cookies and no advertising profile.</li>
+<li><b>Advertising:</b> Google AdSense and its partners use cookies to serve, limit and measure ads and to personalise them where consent allows. In the EEA, the UK and Switzerland that consent comes from Google's message; elsewhere ads are served by default and personalisation can be turned off at <a href="https://adssettings.google.com">adssettings.google.com</a>.</li>
 </ul>
 <h2>How consent works</h2>
-<p>The message you see comes from Google, not from this site. It is configured in our AdSense account and delivered by the AdSense tag: a European regulations message covering the EEA, the UK and Switzerland, and a US state regulations message where those laws apply. There is no first-party consent banner to dismiss.</p>
-<p>Consent Mode v2 defaults are written into every page before Google's script runs: denied for ad storage, ad user data, ad personalisation and analytics storage in the EEA, UK and Switzerland, granted outside those regions. Answering Google's message updates those signals. Clearing this site's cookies and reloading brings the message back if you want to change your answer.</p>
+<p>The message you see comes from Google, not from this site. It is configured in our AdSense account and delivered on every page by our Google Funding Choices consent script: a European regulations message covering the EEA, the UK and Switzerland, and a US state regulations message where those laws apply. There is no first-party consent banner to dismiss.</p>
+<p>The Google Consent Mode v2 defaults are written into every page by our consent script before any Google tag runs: denied for advertising storage, ad user data, ad personalisation and analytics storage in the EEA, the UK and Switzerland, and granted outside those regions. Answering Google's message updates those signals. Clearing this site's cookies and reloading shows the message again if you want to change your answer.</p>
 <h2>Managing cookies yourself</h2>
 <p>You can block or delete cookies in your browser settings. Blocking them may stop ads or analytics from working, and clearing local storage will remove your saved wheels and settings. To manage personalised ads from Google, visit <a href="https://adssettings.google.com">adssettings.google.com</a>. To opt out of many third-party ad vendors, visit <a href="https://www.aboutads.info">aboutads.info</a>. For analytics, the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics Opt-out Browser Add-on</a> blocks measurement across every site that uses Analytics. How Google uses data from partner sites is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 <h2>More information</h2>

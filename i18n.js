@@ -17,9 +17,9 @@
 
   var T = {
     en: {
-      title: 'Yes or No Wheel – Free Random Yes or No Generator | YesNoWheel',
+      title: 'Yes No Wheel – Free Online Decision Wheel With Custom Picker',
       h1yesno: 'Yes or No Wheel – Free Yes No Generator & Decision Spinner',
-      desc: 'Spin the free Yes or No wheel, a random yes or no generator and picker for instant 50/50 decisions. Add Maybe or build a custom spinner. No sign-up.',
+      desc: 'A free online decision tool with a custom picker anyone can use directly in their browser.',
       yesnoMode: 'Yes/No Wheel', customMode: 'Custom Wheel', settings: 'Settings', fullscreen: 'Fullscreen', exitFullscreen: 'Exit fullscreen', language: 'Language', wheelTitlePh: 'Wheel title',
       spin: 'SPIN', yes: 'Yes', no: 'No', maybe: 'Maybe', opt2: 'Yes / No', opt3: 'Yes / No / Maybe', sets: 'Number of sets', tally: 'Scoreboard', resetTally: 'Reset scoreboard',
       listView: 'List', textView: 'Text', addEntry: 'Add entry', entryPh: 'Enter an option', textPh: 'One entry per line.\nUse "weight, text" to set a weight, e.g. 3, Pizza', search: 'Search entries', shuffle: 'Shuffle', sortAZ: 'Sort A–Z', delEmpty: 'Delete empty', clearAll: 'Clear all', importFile: 'Import CSV/TXT', exportCSV: 'Export CSV', exportJSON: 'Export JSON', restoreHidden: 'Restore hidden',

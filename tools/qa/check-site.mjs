@@ -204,6 +204,24 @@ for (const [name, { html }] of pages) {
     }
   }
 
+  /* Consent and shared scripts: gfc-consent.js sets the Google Consent Mode v2
+     defaults before any ad or analytics tag. No page may set inline defaults
+     or an inline third-party ad script. Every page must load
+     gfc-consent.js first and nav.js. Comments are ignored. */
+  const noComments = html.replace(/<!--[\s\S]*?-->/g, '');
+  if (/gtag\s*\(\s*['"]consent['"]\s*,\s*['"]default['"]/.test(noComments)) {
+    fail(name, 'sets inline consent defaults; gfc-consent.js sets them');
+  }
+  for (const script of noComments.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi) || []) {
+    if (/atOptions/.test(script)) fail(name, 'has an inline atOptions script');
+  }
+  const firstScript = (noComments.match(/<script\b[^>]*>/i) || [''])[0];
+  if (!/<script\b[^>]*\bsrc\s*=\s*["'](?:[^"']*\/)?gfc-consent\.js(?:\?[^"']*)?["']/i.test(firstScript)) {
+    fail(name, 'does not load gfc-consent.js first');
+  }
+  const navRe = /<script\b[^>]*\bsrc\s*=\s*["'](?:[^"']*\/)?nav\.js(?:\?[^"']*)?["']/i;
+  if (!navRe.test(noComments)) fail(name, 'does not load nav.js');
+
   checkBalance(name, html);
 }
 

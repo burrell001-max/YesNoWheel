@@ -127,6 +127,7 @@ button { cursor: pointer; }
 .stage { display: flex; flex-direction: column; align-items: center; gap: 12px; color: var(--stage-text); text-align: center; }
 .stage-title { margin: 4px 0 0; font-size: clamp(1.3rem, 3vw, 2rem); line-height: 1.2; word-break: break-word; }
 .stage-desc { margin: 0; max-width: 560px; opacity: .8; }
+.stage-intro { margin: 0; max-width: 640px; font-size: clamp(.86rem, 1.6vw, 1rem); font-weight: 600; line-height: 1.45; }
 .hint { margin: 4px 0 0; font-size: .8rem; opacity: .65; }
 
 .wheel-wrap { position: relative; width: min(100%, 78vh, 640px); aspect-ratio: 1 / 1; }
@@ -323,8 +324,8 @@ body.present .banner, body.embed .banner { display: none !important; }
 /* ---------- Wheel stage like Picker Wheel: sage backdrop, round floating buttons ---------- */
 .stage { position: relative; background: #d9e0d4; }
 [data-theme="dark"] .stage { background: #2b3a2a; }
-.stage-title, .stage-desc, .hint, .tally-label { color: #1d1633; }
-[data-theme="dark"] .stage-title, [data-theme="dark"] .stage-desc, [data-theme="dark"] .hint, [data-theme="dark"] .tally-label { color: #fff4dc; }
+.stage-title, .stage-desc, .stage-intro, .hint, .tally-label { color: #1d1633; }
+[data-theme="dark"] .stage-title, [data-theme="dark"] .stage-desc, [data-theme="dark"] .stage-intro, [data-theme="dark"] .hint, [data-theme="dark"] .tally-label { color: #fff4dc; }
 .fab-col { position: absolute; right: 12px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
 .fab-col.top { top: 12px; } .fab-col.bottom { bottom: 12px; }
 .fab { width: 46px; height: 46px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 12px; background: #fff; color: #1d1633; font-size: 1.25rem; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
@@ -344,7 +345,7 @@ body.present .fab-col, body.embed .fab-col { display: none; }
   /* Same-specificity as the [data-theme="dark"] rules above, so dark-theme
      wheels also print on white paper with dark ink. */
   .stage, [data-theme="dark"] .stage { border: 0; box-shadow: none; background: transparent; padding: 0; color: #000; }
-  .stage-title, .stage-desc, [data-theme="dark"] .stage-title, [data-theme="dark"] .stage-desc { color: #000; }
+  .stage-title, .stage-desc, .stage-intro, [data-theme="dark"] .stage-title, [data-theme="dark"] .stage-desc, [data-theme="dark"] .stage-intro { color: #000; }
   .wheel-wrap { width: 150mm; margin: 0 auto; }
 }
 
@@ -433,6 +434,7 @@ body.present .fab-col, body.embed .fab-col { display: none; }
   .layout { padding-top: 8px; }
   .stage { padding: 12px 10px 14px; gap: 8px; }
   .stage-title { font-size: 1.05rem; margin: 0; }
+  .stage-intro { font-size: .8rem; line-height: 1.35; padding-right: 52px; }
   .stage-desc, .hint { display: none; }
   /* The scoreboard wraps onto two rows on a 310px stage: heading, chips, and the
      reset button. That second row is height the wheel can use, and the chips

@@ -51,8 +51,8 @@
   };
   var PAGE = PAGES[SLUG] || { tool: SLUG, template: 'other' };
   var pageTracked = false;
-  /* events are fire-and-forget: if tags.js is blocked or the visitor has not
-     accepted analytics cookies, nothing leaves and the wheel is unaffected */
+  /* events are fire-and-forget: if tags.js is blocked or consent denies analytics
+     storage, nothing leaves and the wheel is unaffected */
   function track(name, params) {
     return typeof window.ynwTrack === 'function' && window.ynwTrack(name, params) === true;
   }
@@ -63,8 +63,8 @@
   }
   function trackPage() {
     if (pageTracked) return;
-    /* stays false while analytics cookies are refused, so accepting the
-       banner later still reports the page. This is the only event that
+    /* stays false while analytics consent is denied, so granting consent
+       later still reports the page. This is the only event that
        carries the page identity: spin and wheel_mode would only repeat what
        page_location already says. */
     pageTracked = track('tool_page', { tool: PAGE.tool, template: PAGE.template, language: lang });
