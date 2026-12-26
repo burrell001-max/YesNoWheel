@@ -26,8 +26,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Custom Picker Wheel: Spin Your Own List</title>
-  <meta name="description" content="Free spin the wheel generator: type or paste your own list, customize colors, weights and images, then spin to pick a winner. No sign-up needed.">
-  <meta name="keywords" content="yes or no wheel, yes no wheel, yes no picker wheel, random decision wheel, spin the wheel, custom picker wheel, random name picker, decision maker, wheel of names, raffle wheel">
+  <meta name="description" content="Type or paste your own list, set colors, weights and images, then spin the wheel to pick a winner. Free, with no sign-up needed.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#7a4dff">
   <link rel="canonical" href="https://yesnowheel.xyz/custom-picker-wheel.html">
@@ -35,7 +34,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="YesNoWheel">
   <meta property="og:title" content="Custom Picker Wheel: Spin Your Own List">
-  <meta property="og:description" content="Free spin the wheel generator: type or paste your own list, customize colors, weights and images, then spin to pick a winner. No sign-up needed.">
+  <meta property="og:description" content="Type or paste your own list, set colors, weights and images, then spin the wheel to pick a winner. Free, with no sign-up needed.">
   <meta property="og:url" content="https://yesnowheel.xyz/custom-picker-wheel.html">
   <meta property="og:image" content="https://yesnowheel.xyz/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -43,7 +42,7 @@
   <meta property="og:image:alt" content="YesNoWheel — the free Yes or No decision wheel">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Custom Picker Wheel: Spin Your Own List">
-  <meta name="twitter:description" content="Free spin the wheel generator: type or paste your own list, customize colors, weights and images, then spin to pick a winner. No sign-up needed.">
+  <meta name="twitter:description" content="Type or paste your own list, set colors, weights and images, then spin the wheel to pick a winner. Free, with no sign-up needed.">
   <meta name="twitter:image" content="https://yesnowheel.xyz/og-image.png">
 
 <link rel="preload" as="font" type="font/woff2" href="fonts/bricolage-grotesque-latin.woff2" crossorigin><link rel="stylesheet" href="style.css">
@@ -54,9 +53,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Spin the Wheel Generator - Free Custom Picker Wheel",
+      "name": "Custom Picker Wheel: Spin Your Own List",
       "url": "https://yesnowheel.xyz/custom-picker-wheel.html",
-      "description": "Free spin the wheel generator: type or paste your own list, customize colors, weights and images, then spin to pick a winner. No sign-up needed.",
+      "description": "Type or paste your own list, set colors, weights and images, then spin the wheel to pick a winner. Free, with no sign-up needed.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript and HTML5 canvas",
@@ -89,7 +88,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Spin the Wheel Generator - Free Custom Picker Wheel | YesNoWheel",
+          "name": "Custom Picker Wheel: Spin Your Own List | YesNoWheel",
           "item": "https://yesnowheel.xyz/custom-picker-wheel.html"
         }
       ]
@@ -110,7 +109,7 @@
             "name": "Why did my entries disappear?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The page keeps entries in this browser on this device. Clearing site data, using a private window or switching browsers starts you with an empty wheel, so export a CSV of anything you want to keep."
+                "text": "The page keeps entries in this browser on this device. Clearing site data, using a private window or switching browsers starts you with the example list, so export a CSV of anything you want to keep."
             }
         },
         {
@@ -182,7 +181,7 @@
   <div class="banner">
     <div class="banner-text">
       <div class="banner-title">Custom Picker Wheel</div>
-      <div class="banner-tag">Free spin the wheel generator</div>
+      <div class="banner-tag">Your list, your rules</div>
       <input id="titleInput" class="title-input" type="text" maxlength="80" data-i18n-ph="wheelTitlePh" data-i18n-title="wheelTitlePh" autocomplete="off">
     </div>
   </div>
@@ -297,7 +296,7 @@
 
 <div class="guide" lang="en">
     <section><h2>A wheel for a list you write yourself</h2>
-    <p>The custom picker is the general-purpose version of this site: the other wheels arrive with a known set of entries, and this one arrives empty so you can supply the set. Names, chores, raffle tickets, films, tasks, prizes, anything that can be written on one line can go on a slice.</p>
+    <p>The custom picker is the general-purpose version of this site: the other wheels arrive with a ready-made list, and this one starts with a short example list of chores that you replace with your own. Names, chores, raffle tickets, films, tasks, prizes, anything that can be written on one line can go on a slice.</p>
     <p>Because you write the list, you also control the odds. Each entry carries a weight, so a ticket holder with six tickets can be six times as likely as one with a single ticket, and every slice can carry its own color or picture. Nothing is uploaded and no account is involved: the list lives in the browser you are using.</p></section>
     <hr>
     <section><h2>How to use it</h2>
@@ -388,7 +387,7 @@
     <li><a href="post-weighted-probability-wheel.html">Weighted probability with worked numbers</a> shows how the weights on this page turn into chances.</li>
     </ul></section>
     <hr>
-    <section><h2>Questions people ask</h2><details><summary>How many entries can one wheel hold?</summary><p>Five hundred. Past a few dozen slices the labels get cramped, so a shorter list is easier to read from across a room.</p></details><details><summary>Why did my entries disappear?</summary><p>The page keeps entries in this browser on this device. Clearing site data, using a private window or switching browsers starts you with an empty wheel, so export a CSV of anything you want to keep.</p></details><details><summary>Can a slice show a picture instead of text?</summary><p>Yes. Each entry has an image control that accepts a pasted address or an uploaded file, and the picture is drawn inside that slice.</p></details><details><summary>What does a weight of 0 do?</summary><p>It keeps the entry in the list but takes it off the wheel. That is useful for a name or prize you want to leave out of this round without deleting it.</p></details><details><summary>Do entries keep their color when I paste a new list?</summary><p>Yes, when the text matches. The wheel pairs a pasted line with an existing entry of the same name and reuses its color, weight and picture. A new name arrives with the default styling.</p></details><details><summary>Can I put the wheel on my own website?</summary><p>Yes. Settings has an embed code, an iframe pointed at this page with your list in the address. Paste it into a page that allows iframes and the wheel runs there.</p></details></section></div>
+    <section><h2>Questions people ask</h2><details><summary>How many entries can one wheel hold?</summary><p>Five hundred. Past a few dozen slices the labels get cramped, so a shorter list is easier to read from across a room.</p></details><details><summary>Why did my entries disappear?</summary><p>The page keeps entries in this browser on this device. Clearing site data, using a private window or switching browsers starts you with the example list, so export a CSV of anything you want to keep.</p></details><details><summary>Can a slice show a picture instead of text?</summary><p>Yes. Each entry has an image control that accepts a pasted address or an uploaded file, and the picture is drawn inside that slice.</p></details><details><summary>What does a weight of 0 do?</summary><p>It keeps the entry in the list but takes it off the wheel. That is useful for a name or prize you want to leave out of this round without deleting it.</p></details><details><summary>Do entries keep their color when I paste a new list?</summary><p>Yes, when the text matches. The wheel pairs a pasted line with an existing entry of the same name and reuses its color, weight and picture. A new name arrives with the default styling.</p></details><details><summary>Can I put the wheel on my own website?</summary><p>Yes. Settings has an embed code, an iframe pointed at this page with your list in the address. Paste it into a page that allows iframes and the wheel runs there.</p></details></section></div>
 
 <footer class="sitefoot"><div class="cols">
   <div><b>YesNoWheel</b>&copy; 2026</div>
@@ -519,6 +518,7 @@
         letters: { t: 'Letter Picker Wheel', e: S('A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z') },
         numbers: { t: 'Number Picker Wheel', e: S('1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20') },
         dates: { t: 'Date Picker Wheel', e: function () { var a = [], d = new Date(); for (var i = 0; i < 14; i++) { var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + i); a.push(x.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })); } return a; } },
+        custom: { t: 'Custom Picker Wheel', e: S('Dishes,Laundry,Vacuum,Trash,Tidying up,Setting the table') },
         image: { t: 'Image Picker Wheel' }
       };
       /* Published before app.js runs so the first render already has this
